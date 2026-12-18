@@ -10,7 +10,7 @@
   l'empreinte doit être recalculée, sinon le site ne s'affichera plus.
   Modifier le texte, CONFIG ou SEED ne change PAS l'empreinte.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dzX+4Nq286Ml2VP062YcnyD5fCTWMWRWlS5C0diIeRw='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://raw.githubusercontent.com https://i.ytimg.com; connect-src https://docs.google.com https://*.googleusercontent.com; frame-src https://docs.google.com https://accounts.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Pod+mzvm3fBV0azAJUyl/sFnpLUHDpuzYlguzQTmRgI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://raw.githubusercontent.com https://i.ytimg.com; connect-src https://docs.google.com https://*.googleusercontent.com; frame-src https://docs.google.com https://accounts.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Projets ITS – EPISEN · Santé, IA & Cybersécurité</title>
 <meta name="description" content="Les projets MESPI et PoC des élèves-ingénieurs de la spécialité ITS (Ingénierie et Technologies pour la Santé) de l'EPISEN : parcours IA&D-S (Intelligence Artificielle et Données de Santé) et Cyber-S (Cybersécurité en Santé).">
@@ -831,9 +831,11 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 .stage .dur i{transition:width 1.3s cubic-bezier(.2,.8,.2,1) .25s}
 .stage-cta{display:flex;justify-content:center;margin-top:26px}
 /* Pages « vue » : stages, pour qui */
+.stage-cta .btn{white-space:normal;text-align:center;max-width:100%}
 .speech{max-width:760px;margin-top:8px}
 .speech h3{font-size:19px;letter-spacing:-.02em;margin:30px 0 8px}
 .speech p{font-size:16.5px;line-height:1.7}
+.speech p+p{margin-top:12px}
 .speech p:not(.lead-xl){color:var(--ink)}
 .speech a{color:var(--brand);font-weight:700;text-underline-offset:3px}
 .tbl-wrap{overflow-x:auto;margin-top:14px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
@@ -954,6 +956,7 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <a href="#formation">La formation</a>
       <a href="#specialite">La spécialité</a>
       <a href="#infos-stages" data-view="infos-stages">Stages</a>
+      <a href="#apres" data-view="apres">Après l'école</a>
       <a href="#contribuer">Contribuer</a>
       <a href="#projets">Projets</a>
       <a href="#contacts" data-view="contacts">Contacts</a>
@@ -1400,6 +1403,81 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 </section>
 
 
+<section class="section view" id="view-apres" aria-labelledby="view-apres-t">
+  <div class="wrap">
+    <a href="#" class="back">← Retour à l'accueil</a>
+    <span class="kicker">Après l'école</span>
+    <h1 class="section-title view-title" id="view-apres-t" tabindex="-1">Et après <em>le diplôme ?</em></h1>
+    <div class="speech">
+      <p class="lead-xl">Le diplôme d'ingénieur ITS ouvre plusieurs voies. On peut travailler tout de suite, faire de la recherche avec un doctorat, ou compléter sa formation.</p>
+      <h3>Travailler</h3>
+      <p>Le double profil numérique et santé intéresse beaucoup de structures. On pense aux hôpitaux et à leurs services informatiques, aux éditeurs de logiciels de santé, aux entreprises de dispositifs médicaux, aux start-up de la e-santé et aux sociétés de cybersécurité. Côté IA&amp;D-S, on vise plutôt les métiers de la donnée et de l'IA en santé. Côté Cyber-S, la sécurité des systèmes et des données de santé.</p>
+      <p>Le stage de fin d'études est souvent la porte d'entrée. Les structures qui ont déjà accueilli des ITS sont sur la <a href="#stage-3a">page du stage de fin d'études</a>.</p>
+      <h3>Faire un doctorat</h3>
+      <p>Le doctorat est une formation par la recherche d'environ trois ans. Le diplôme d'ingénieur donne le grade de master, ce qui permet de s'inscrire en thèse. Le doctorant mène un projet de recherche dans un laboratoire, encadré par un directeur de thèse, et rattaché à une école doctorale.</p>
+      <p>Une thèse est en général financée. Il existe deux grandes voies. Le contrat doctoral est proposé par l'école doctorale ou par un projet de recherche. La convention CIFRE associe une entreprise, un laboratoire et le doctorant, qui est salarié de l'entreprise. Elle est gérée par l'<a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT</a>.</p>
+      <h3>Se préparer depuis ITS</h3>
+      <p>Le stage de fin d'études peut se faire en laboratoire de recherche. C'est le meilleur moyen de savoir si la recherche te plaît. Tu peux aussi en parler aux enseignants-chercheurs de l'école et lire des articles scientifiques sur les sujets qui t'intéressent. Les sujets de thèse sont publiés sur <a href="https://theses.fr" target="_blank" rel="noopener noreferrer">theses.fr</a> et sur le site de l'<a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">ABG</a>.</p>
+      <h3>Compléter sa formation</h3>
+      <p>Après un diplôme d'ingénieur, on peut aussi suivre un mastère spécialisé ou un master pour se spécialiser davantage, par exemple en management de la santé ou en recherche.</p>
+    </div>
+    <p class="see">Tous les sites cités et d'autres ressources : <a href="#liens-utiles">page Liens utiles →</a></p>
+    <p class="fineprint">Informations générales, à vérifier auprès de l'école, de l'UPEC et des sites officiels.</p>
+  </div>
+</section>
+
+<section class="section view" id="view-liens" aria-labelledby="view-liens-t">
+  <div class="wrap">
+    <a href="#" class="back">← Retour à l'accueil</a>
+    <span class="kicker">Liens utiles</span>
+    <h1 class="section-title view-title" id="view-liens-t" tabindex="-1">Les liens <em>qui servent</em></h1>
+    <p class="lead-xl">Les sites officiels pour financer ton stage, trouver un emploi et préparer une thèse.</p>
+
+    <h2 class="sub-title">Financer son stage <em>à l'étranger</em></h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Aide</th><th>Pour qui</th><th>Lien</th></tr></thead>
+      <tbody>
+        <tr><td><b>Aide à la mobilité internationale (AMI)</b></td><td>Étudiants boursiers. Demande auprès de l'école.</td><td><a href="https://www.etudiant.gouv.fr/fr/bourses-erasmus-et-aide-la-mobilite-internationale-ami-67" target="_blank" rel="noopener noreferrer">etudiant.gouv.fr ↗</a></td></tr>
+        <tr><td><b>Erasmus+</b></td><td>Stage ou études en Europe et dans les pays partenaires.</td><td><a href="https://info.erasmusplus.fr" target="_blank" rel="noopener noreferrer">info.erasmusplus.fr ↗</a></td></tr>
+        <tr><td><b>Bourses et logement</b></td><td>Dossier social étudiant, bourse sur critères sociaux.</td><td><a href="https://messervices.etudiant.gouv.fr" target="_blank" rel="noopener noreferrer">messervices.etudiant.gouv.fr ↗</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="see">Les aides de l'école et les démarches : demande au service des relations internationales, voir <a href="#contacts">Contacts →</a></p>
+
+    <h2 class="sub-title">Trouver un stage <em>ou un emploi</em></h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://www.1jeune1solution.gouv.fr" target="_blank" rel="noopener noreferrer">1jeune1solution.gouv.fr ↗</a></td><td>Offres de stage, d'alternance et d'emploi, aides pour les jeunes.</td></tr>
+        <tr><td><a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">apec.fr ↗</a></td><td>Offres pour cadres et jeunes diplômés, conseils pour le premier emploi.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Recherche <em>et doctorat</em></h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://theses.fr" target="_blank" rel="noopener noreferrer">theses.fr ↗</a></td><td>Les thèses en cours et soutenues en France, par sujet et par laboratoire.</td></tr>
+        <tr><td><a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">abg.asso.fr ↗</a></td><td>Offres de thèse et d'emploi pour doctorants et docteurs.</td></tr>
+        <tr><td><a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT, dispositif CIFRE ↗</a></td><td>Faire sa thèse salarié d'une entreprise, avec un laboratoire.</td></tr>
+        <tr><td><a href="https://www.en.u-pec.fr/en/doctoral-studies" target="_blank" rel="noopener noreferrer">Doctorat à l'UPEC ↗</a></td><td>Les écoles doctorales et l'inscription en thèse à l'UPEC.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Lire des articles <em>scientifiques</em></h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener noreferrer">PubMed ↗</a></td><td>La base de référence des articles en santé et en biomédical.</td></tr>
+        <tr><td><a href="https://hal.science" target="_blank" rel="noopener noreferrer">HAL ↗</a></td><td>Les articles et thèses de la recherche française, en accès libre.</td></tr>
+        <tr><td><a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></td><td>Moteur de recherche d'articles, toutes disciplines.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="see">Un lien à ajouter ? <a href="#" data-contact="Proposition de lien utile">Propose-le →</a></p>
+    <p class="fineprint">Liens vers des sites officiels ou de référence. Les montants et conditions des aides changent chaque année : vérifie sur le site concerné.</p>
+  </div>
+</section>
+
 <section class="section view" id="contacts-view" aria-labelledby="contacts-title">
   <div class="wrap">
     <a href="#" class="back">← Retour à l'accueil</a>
@@ -1439,6 +1517,8 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <nav class="foot-links" aria-label="Liens du pied de page">
         <a href="#projets">Projets</a>
         <a href="#infos-stages">Stages</a>
+        <a href="#apres">Après l'école</a>
+        <a href="#liens-utiles">Liens utiles</a>
         <a href="#contacts">Contacts</a>
         <a href="#ajouter">Ajouter mon projet</a>
         <a href="#" data-contact="Signalement d'un contenu">Signaler un contenu</a>
@@ -1924,6 +2004,8 @@ const VIEWS = {
   "stage-1a":     {id:"view-stage1a",     title:"Stage de 1re année"},
   "stage-2a":     {id:"view-stage2a",     title:"Stage à l'étranger (2e année)"},
   "stage-3a":     {id:"view-stage3a",     title:"Stage de fin d'études"},
+  "apres":        {id:"view-apres",       title:"Après l'école"},
+  "liens-utiles": {id:"view-liens",       title:"Liens utiles"},
 };
 function applyView(){
   let h=""; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(e){}
