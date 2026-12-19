@@ -10,9 +10,9 @@
   l'empreinte doit être recalculée, sinon le site ne s'affichera plus.
   Modifier le texte, CONFIG ou SEED ne change PAS l'empreinte.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Pod+mzvm3fBV0azAJUyl/sFnpLUHDpuzYlguzQTmRgI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://raw.githubusercontent.com https://i.ytimg.com; connect-src https://docs.google.com https://*.googleusercontent.com; frame-src https://docs.google.com https://accounts.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-tB7FefpCPvnzq3urKasq/LTCXDMW4pEA2e5X0LbjGog='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://raw.githubusercontent.com https://i.ytimg.com; connect-src https://docs.google.com https://*.googleusercontent.com; frame-src https://docs.google.com https://accounts.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Projets ITS – EPISEN · Santé, IA & Cybersécurité</title>
+<title>Projets ITS, EPISEN</title>
 <meta name="description" content="Les projets MESPI et PoC des élèves-ingénieurs de la spécialité ITS (Ingénierie et Technologies pour la Santé) de l'EPISEN : parcours IA&D-S (Intelligence Artificielle et Données de Santé) et Cyber-S (Cybersécurité en Santé).">
 <link rel="canonical" href="https://projets-its-episen.github.io/">
 <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Projets ITS">
-<meta property="og:title" content="Projets ITS – ce que les élèves-ingénieurs construisent vraiment">
+<meta property="og:title" content="Projets ITS, les projets des élèves-ingénieurs ITS">
 <meta property="og:description" content="Santé connectée, IA&D-S et Cyber-S : les projets étudiants de la spécialité Ingénierie et Technologies pour la Santé de l'EPISEN.">
 <meta property="og:url" content="https://projets-its-episen.github.io/">
 <meta property="og:image" content="https://projets-its-episen.github.io/og-image.jpg">
@@ -42,7 +42,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232457f5'/%3E%3Cstop offset='1' stop-color='%230ba597'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M8 36h12l4-8 6 18 6-26 5 16h15' fill='none' stroke='%23fff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <!-- =========================================================
      CONFIGURATION : la seule partie à modifier
@@ -275,7 +275,7 @@
     "type": "PoC",
     "parcours": "IA&D-S",
     "domaine": "Imagerie",
-    "resume": "Une aide au tri des lésions cutanées par vision par ordinateur, à partir d'une simple photo.",
+    "resume": "Une aide au tri des lésions cutanées par vision par ordinateur, à partir d'une photo.",
     "description": "Problème : les délais pour consulter un dermatologue sont longs.\n\nSolution : un modèle de classification d'images entraîné sur une base publique (ISIC) qui indique le niveau de priorité d'une lésion, sans jamais remplacer l'avis médical.",
     "technos": "TensorFlow, OpenCV, FastAPI, ISIC",
     "image": "images/exemples/dermascan.jpg"
@@ -385,7 +385,7 @@
     "type": "MESPI",
     "parcours": "IA&D-S",
     "domaine": "IA & Data",
-    "resume": "Suivre les exercices de rééducation à la maison grâce à une simple webcam et à l'estimation de posture.",
+    "resume": "Suivre les exercices de rééducation à la maison avec une webcam et à l'estimation de posture.",
     "description": "Problème : entre deux séances de kinésithérapie, les exercices sont souvent mal réalisés.\n\nSolution : une application qui détecte la posture en temps réel, compte les répétitions et signale les mouvements incorrects.",
     "technos": "MediaPipe, OpenCV, Python, Flask",
     "image": "images/exemples/rehabmotion.jpg"
@@ -939,6 +939,29 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
   .hv-card{animation:none!important}
 }
 @media print{.js .reveal{opacity:1!important;transform:none!important}.top,.toolbar,.add-card,.contrib,.ecg,.hero-cta{display:none!important}body{background:#fff;color:#000}.card{break-inside:avoid;box-shadow:none}}
+
+/* sobriété */
+:root{--serif:var(--sans)}
+.section-title em,.sub-title em,.passport h3 em,.accent{font:inherit;font-style:normal;color:inherit;background:none;-webkit-background-clip:initial;background-clip:initial}
+.hero-grid{grid-template-columns:1fr}
+.aud,.point{background:none;border:none;box-shadow:none;padding:0;border-radius:0}
+.aud:hover,a.aud:hover{transform:none;box-shadow:none}
+.audience,.points{gap:28px}
+.steps{display:block;margin:20px 0 28px;padding-left:20px;list-style:decimal}
+.steps li{background:none;border:none;padding:0;margin-bottom:10px;border-radius:0}
+.steps li::before{content:none}
+.steps b{display:inline;margin-right:6px}
+.steps b::after{content:"."}
+a.stage:hover{transform:none}
+.aud::after,.glow::before{content:none}
+.stage .yr,.track h4{text-transform:none;letter-spacing:0;font-size:14px}
+.card:hover{transform:none}
+.proc{display:block;list-style:decimal;padding-left:22px;max-width:760px}
+.proc li{background:none;border:none;box-shadow:none;border-radius:0;padding:0;margin-bottom:12px}
+.proc li::before{content:none}
+.proc b{display:inline;margin-right:6px}
+.proc b::after{content:"."}
+.proc span{font-size:15px}
 </style>
 </head>
 <body>
@@ -973,39 +996,13 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 </header>
 
 <section class="hero">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <svg class="ecg" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-    <defs><linearGradient id="ecg-grad" x1="0" x2="1"><stop offset="0" stop-color="#2457f5"/><stop offset="1" stop-color="#0ba597"/></linearGradient></defs>
-    <path class="trace" d="M0 82H300l14-10 10 10h22l8 14 14-74 16 84 10-24h30q20-24 40 0H700l14-10 10 10h22l8 14 14-74 16 84 10-24h30q20-24 40 0H1200"/>
-    <path class="blip" d="M0 82H300l14-10 10 10h22l8 14 14-74 16 84 10-24h30q20-24 40 0H700l14-10 10 10h22l8 14 14-74 16 84 10-24h30q20-24 40 0H1200"/>
-  </svg>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>Spécialité ITS · EPISEN · UPEC</span>
-      <h1>Ce que les élèves-ingénieurs ITS <em class="accent">construisent vraiment.</em></h1>
-      <p class="lede">Santé connectée, intelligence artificielle, cybersécurité… Découvrez concrètement les projets MESPI et PoC réalisés par les étudiants de la spécialité <strong>Ingénierie et Technologies pour la Santé</strong>.</p>
+      <h1>Les projets des élèves-ingénieurs ITS</h1>
+      <p class="lede">Les projets MESPI et PoC réalisés par les étudiants de la spécialité <strong>Ingénierie et Technologies pour la Santé</strong> de l'EPISEN, en santé connectée, intelligence artificielle et cybersécurité.</p>
       <div class="hero-cta">
-        <a href="#projets" class="btn btn-primary">Explorer les projets
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+        <a href="#projets" class="btn btn-primary">Explorer les projets</a>
         <a href="#ajouter" class="btn btn-ghost">Ajouter mon projet</a>
-      </div>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <div class="hv-card hv-ecg">
-        <div class="hv-head"><span class="hv-dot" style="--c:var(--coral)"></span>Signal de santé<span class="live">EN DIRECT</span></div>
-        <svg viewBox="0 0 300 76" preserveAspectRatio="none"><path class="grid-bg" d="M0 0V76"/><path class="grid-bg" d="M25 0V76"/><path class="grid-bg" d="M50 0V76"/><path class="grid-bg" d="M75 0V76"/><path class="grid-bg" d="M100 0V76"/><path class="grid-bg" d="M125 0V76"/><path class="grid-bg" d="M150 0V76"/><path class="grid-bg" d="M175 0V76"/><path class="grid-bg" d="M200 0V76"/><path class="grid-bg" d="M225 0V76"/><path class="grid-bg" d="M250 0V76"/><path class="grid-bg" d="M275 0V76"/><path class="grid-bg" d="M300 0V76"/><path class="grid-bg" d="M0 19H300"/><path class="grid-bg" d="M0 38H300"/><path class="grid-bg" d="M0 57H300"/><path class="tr" d="M0 46H40l8-6 6 6h10l5 8 8-40 9 46 6-14h16q10-12 20 0H150l8-6 6 6h10l5 8 8-40 9 46 6-14h16q10-12 20 0H300"/><path class="tr2" d="M0 46H40l8-6 6 6h10l5 8 8-40 9 46 6-14h16q10-12 20 0H150l8-6 6 6h10l5 8 8-40 9 46 6-14h16q10-12 20 0H300"/></svg>
-        <div class="hv-row"><b>72</b><small>bpm</small><span class="tagx">ECG · EMG · capteurs</span></div>
-      </div>
-      <div class="hv-card hv-ia">
-        <div class="hv-head"><span class="hv-dot" style="--c:var(--ia)"></span>IA&amp;D-S<span class="sub">Modèle</span></div>
-        <svg viewBox="0 0 224 120" aria-hidden="true"><line x1="20" y1="25" x2="82" y2="14"/><line x1="20" y1="25" x2="82" y2="46"/><line x1="20" y1="25" x2="82" y2="78"/><line x1="20" y1="25" x2="82" y2="106"/><line x1="20" y1="60" x2="82" y2="14"/><line x1="20" y1="60" x2="82" y2="46"/><line x1="20" y1="60" x2="82" y2="78"/><line x1="20" y1="60" x2="82" y2="106"/><line x1="20" y1="95" x2="82" y2="14"/><line x1="20" y1="95" x2="82" y2="46" class="hot"/><line x1="20" y1="95" x2="82" y2="78"/><line x1="20" y1="95" x2="82" y2="106"/><line x1="82" y1="14" x2="146" y2="28"/><line x1="82" y1="14" x2="146" y2="60" class="hot"/><line x1="82" y1="14" x2="146" y2="92"/><line x1="82" y1="46" x2="146" y2="28"/><line x1="82" y1="46" x2="146" y2="60"/><line x1="82" y1="46" x2="146" y2="92" class="hot"/><line x1="82" y1="78" x2="146" y2="28" class="hot"/><line x1="82" y1="78" x2="146" y2="60"/><line x1="82" y1="78" x2="146" y2="92"/><line x1="82" y1="106" x2="146" y2="28"/><line x1="82" y1="106" x2="146" y2="60"/><line x1="82" y1="106" x2="146" y2="92"/><line x1="146" y1="28" x2="204" y2="44" class="hot"/><line x1="146" y1="28" x2="204" y2="76"/><line x1="146" y1="60" x2="204" y2="44"/><line x1="146" y1="60" x2="204" y2="76"/><line x1="146" y1="92" x2="204" y2="44"/><line x1="146" y1="92" x2="204" y2="76"/><circle cx="20" cy="25" r="6" class="on"/><circle cx="20" cy="60" r="6"/><circle cx="20" cy="95" r="6"/><circle cx="82" cy="14" r="6"/><circle cx="82" cy="46" r="6" class="on"/><circle cx="82" cy="78" r="6"/><circle cx="82" cy="106" r="6"/><circle cx="146" cy="28" r="6"/><circle cx="146" cy="60" r="6" class="on"/><circle cx="146" cy="92" r="6"/><circle cx="204" cy="44" r="6" class="on"/><circle cx="204" cy="76" r="6"/></svg>
-        <div class="hv-bar"><span></span></div>
-        <span class="hv-cap">Apprentissage sur données de santé</span>
-      </div>
-      <div class="hv-card hv-cy">
-        <div class="hv-head"><span class="hv-dot" style="--c:var(--cy-2)"></span>Cyber-S<span class="sub">Protection</span></div>
-        <svg viewBox="0 0 120 120"><path class="shield" d="M60 8 104 24v34c0 28-20 46-44 54C36 104 16 86 16 58V24Z"/><path class="lock" d="M48 60v-9a12 12 0 0 1 24 0v9"/><rect class="lock" x="42" y="60" width="36" height="28" rx="6"/><path class="lock" d="M60 70v8"/><line class="scan" x1="22" y1="62" x2="98" y2="62"/></svg>
-        <ul class="hv-checks"><li>Communications chiffrées</li><li>Données patient protégées</li></ul>
       </div>
     </div>
   </div>
@@ -1023,27 +1020,23 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section" id="pour-qui" style="padding-top:40px">
   <div class="wrap">
-    <span class="kicker">Pour qui ?</span>
-    <h2 class="section-title">Une vitrine, <em>trois regards</em></h2>
-    <p class="section-sub">Ce site montre ce qui se fait réellement en ITS, au-delà des plaquettes.</p>
-    <div class="audience reveal">
-      <a class="aud glow" href="#candidats" style="--c:#2457f5">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+    <h2 class="section-title">À qui s'adresse le site</h2>
+    <p class="section-sub">Le site s'adresse aux futurs candidats, aux entreprises et aux étudiants de 1re année.</p>
+    <div class="audience">
+      <a class="aud" href="#candidats" style="--c:#2457f5">
         <h3>Futurs candidats</h3>
-        <p>Découvre à quoi ressemblent concrètement les projets de la filière avant de faire ton choix d'école.</p>
-        <span class="more">Ce qui t'attend en ITS <i aria-hidden="true">→</i></span>
+        <p>Découvre les projets de la filière avant de faire ton choix d'école.</p>
+        <span class="more">Ce qui t'attend en ITS</span>
       </a>
-      <a class="aud glow" href="#entreprises" style="--c:#0ba597">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+      <a class="aud" href="#entreprises" style="--c:#0ba597">
         <h3>Entreprises &amp; recruteurs</h3>
         <p>Repérez des profils formés à l'IA appliquée aux données de santé et à la cybersécurité des systèmes de santé.</p>
-        <span class="more">Profils et stages <i aria-hidden="true">→</i></span>
+        <span class="more">Profils et stages</span>
       </a>
-      <a class="aud glow" href="#ing1" style="--c:#ff6a55">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></div>
+      <a class="aud" href="#ing1" style="--c:#ff6a55">
         <h3>Étudiants en ING1</h3>
         <p>Trouve l'inspiration pour ton futur MESPI ou PoC et découvre à quoi mènent les parcours IA&amp;D-S et Cyber-S.</p>
-        <span class="more">Prépare la suite <i aria-hidden="true">→</i></span>
+        <span class="more">Prépare la suite</span>
       </a>
     </div>
   </div>
@@ -1051,55 +1044,46 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section" id="formation">
   <div class="wrap">
-    <div class="reveal">
-      <span class="kicker">La formation</span>
-      <h2 class="section-title">Trois années, <em>un stage chaque année</em></h2>
+    <div >
+      <h2 class="section-title">La formation en trois ans</h2>
       <p class="section-sub">Des fondamentaux jusqu'aux deux axes IA&amp;D-S et Cyber-S. Clique sur une année pour découvrir son stage.</p>
     </div>
-    <div class="stages reveal">
-      <a class="stage glow" href="#stage-1a" style="--w:15.4%">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span>
-        <span class="yr">1re année · S1–S2</span>
+    <div class="stages">
+      <a class="stage" href="#stage-1a" style="--w:15.4%">
+        <span class="yr">1re année, S1–S2</span>
         <h3>Les fondamentaux</h3>
         <p class="desc">Le socle commun de l'ingénieur, entre numérique et santé.</p>
-        <div class="wk"><b data-count="4">4</b><span>semaines de stage min.</span></div>
-        <div class="dur" aria-hidden="true"><i></i></div>
-        <span class="more">Le stage de découverte <i aria-hidden="true">→</i></span>
+        <div class="wk"><b>4</b><span>semaines de stage min.</span></div>
+        <span class="more">Le stage de découverte</span>
       </a>
-      <a class="stage glow" href="#stage-2a" style="--w:61.5%">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span>
-        <span class="yr">2e année · S3–S4</span>
+      <a class="stage" href="#stage-2a" style="--w:61.5%">
+        <span class="yr">2e année, S3–S4</span>
         <h3>Les deux axes</h3>
         <p class="desc">Premiers modules IA&amp;D-S et Cyber-S, puis un stage à l'étranger.</p>
-        <div class="wk"><b data-count="16">16</b><span>semaines de stage min.</span></div>
-        <span class="flag">À l'étranger</span>
-        <div class="dur" aria-hidden="true"><i></i></div>
-        <span class="more">Le stage à l'étranger <i aria-hidden="true">→</i></span>
+        <div class="wk"><b>16</b><span>semaines de stage min.</span></div>
+        <span class="more">Le stage à l'étranger</span>
       </a>
-      <a class="stage glow" href="#stage-3a" style="--w:100%">
-        <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span>
-        <span class="yr">3e année · S5–S6</span>
+      <a class="stage" href="#stage-3a" style="--w:100%">
+        <span class="yr">3e année, S5–S6</span>
         <h3>Approfondissement</h3>
         <p class="desc">Les deux axes se densifient, puis le stage de fin d'études.</p>
-        <div class="wk"><b data-count="26">26</b><span>semaines de stage</span></div>
-        <div class="dur" aria-hidden="true"><i></i></div>
-        <span class="more">Le stage de fin d'études <i aria-hidden="true">→</i></span>
+        <div class="wk"><b>26</b><span>semaines de stage</span></div>
+        <span class="more">Le stage de fin d'études</span>
       </a>
     </div>
-    <div class="stage-cta"><a class="btn btn-ghost" href="#infos-stages">Démarches, documents et calendrier des stages →</a></div>
+    <div class="stage-cta"><a class="btn btn-ghost" href="#infos-stages">Démarches, documents et calendrier des stages</a></div>
   </div>
 </section>
 
 
 <section class="section" id="specialite">
   <div class="wrap">
-    <div class="reveal">
-      <span class="kicker">La spécialité ITS</span>
-      <h2 class="section-title">Une spécialité, <em>deux parcours</em></h2>
+    <div >
+      <h2 class="section-title">La spécialité ITS et ses deux parcours</h2>
       <p class="section-sub">ITS, pour <strong>Ingénierie et Technologies pour la Santé</strong> : former des ingénieurs à la croisée du numérique et de la santé. La formation s'articule autour de deux axes, IA&amp;D-S et Cyber-S.</p>
     </div>
     <div class="tracks">
-      <article class="track track-ia reveal">
+      <article class="track track-ia">
         <svg class="deco" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M15 30 50 15 85 35M15 30 50 50 85 35M15 30 50 85M15 70 50 15M15 70 50 50 85 65M15 70 50 85 85 65M50 50 85 65M50 15 85 65M50 85 85 35"/><g fill="currentColor"><circle cx="15" cy="30" r="6"/><circle cx="15" cy="70" r="6"/><circle cx="50" cy="15" r="6"/><circle cx="50" cy="50" r="6"/><circle cx="50" cy="85" r="6"/><circle cx="85" cy="35" r="6"/><circle cx="85" cy="65" r="6"/></g></svg>
         <span class="acr">IA&amp;D-S</span>
         <h3>Intelligence Artificielle et Données de Santé</h3>
@@ -1111,9 +1095,9 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
           <li>Approfondissement de l'apprentissage machine</li>
           <li>Automatisation de l'analyse des données pour la santé</li>
         </ul>
-        <a class="btn btn-ghost btn-sm" href="#projets" data-parcours="ia">Voir les projets IA&amp;D-S →</a>
+        <a class="btn btn-ghost btn-sm" href="#projets" data-parcours="ia">Voir les projets IA&amp;D-S</a>
       </article>
-      <article class="track track-cy reveal">
+      <article class="track track-cy">
         <svg class="deco" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M50 6 88 20v28c0 24-17 40-38 46C29 88 12 72 12 48V20Z"/><path d="M38 50v-8a12 12 0 0 1 24 0v8"/><rect x="33" y="50" width="34" height="26" rx="5"/></svg>
         <span class="acr">Cyber-S</span>
         <h3>Cybersécurité en Santé</h3>
@@ -1125,7 +1109,7 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
           <li>Sécurité des architectures des systèmes de santé</li>
           <li>Mise en œuvre de systèmes sécurisés en santé</li>
         </ul>
-        <a class="btn btn-ghost btn-sm" href="#projets" data-parcours="cyber">Voir les projets Cyber-S →</a>
+        <a class="btn btn-ghost btn-sm" href="#projets" data-parcours="cyber">Voir les projets Cyber-S</a>
       </article>
     </div>
     <p class="fineprint">D'après la maquette de la spécialité. Site étudiant non officiel : pour le programme de référence, consulte le <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">site de l'EPISEN</a>.</p>
@@ -1134,24 +1118,21 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section" id="contribuer" style="padding-top:8px">
   <div class="wrap">
-    <div class="contrib reveal">
-      <span class="kicker">Contribuer</span>
-      <h2 class="section-title">Ton projet mérite d'être <em>vu.</em></h2>
+    <div class="contrib">
+      <h2 class="section-title">Ajouter ton projet</h2>
       <p class="section-sub">Aucun compte ni code nécessaire : tout passe par un formulaire.</p>
       <ol class="steps">
         <li><b>Clique sur « Ajouter mon projet »</b>Le formulaire s'ouvre directement sur la page.</li>
         <li><b>Décris ton projet</b>Nom, résumé, technologies, équipe, et <strong>une image</strong> (photo, capture d'écran ou schéma en PNG ou JPG) et une vidéo si tu en as.</li>
         <li><b>Il apparaît sur le site</b><span id="step3">Quelques minutes après l'envoi, le temps que la liste se mette à jour.</span></li>
       </ol>
-      <a class="btn btn-primary" href="#ajouter">Ajouter mon projet
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-primary" href="#ajouter">Ajouter mon projet</a>
     </div>
   </div>
 </section>
 
 <main id="projets" class="wrap" tabindex="-1">
-  <span class="kicker">Les projets</span>
-  <h2 class="section-title">Des idées devenues <em>prototypes</em></h2>
+  <h2 class="section-title">Les projets</h2>
   <p class="section-sub">Filtre par parcours (IA&amp;D-S, Cyber-S), type, domaine ou promotion, ou cherche une technologie, un nom, un mot-clé.</p>
 
   <div class="toolbar">
@@ -1183,22 +1164,21 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section view" id="view-stages" aria-labelledby="view-stages-t">
   <div class="wrap">
-    <a href="#formation" class="back">← Retour</a>
-    <span class="kicker">Stages</span>
-    <h1 class="section-title view-title" id="view-stages-t" tabindex="-1">Les stages <em>en un coup d'œil</em></h1>
+    <a href="#formation" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-stages-t" tabindex="-1">Les stages</h1>
     <p class="lead-xl">Un stage chaque année et une expérience obligatoire à l'étranger. Clique sur « Détails » pour tout savoir sur un stage.</p>
     <div class="tbl-wrap">
       <table class="tbl">
         <thead><tr><th>Année</th><th>Étudiants (FISE)</th><th>Apprentis (FISA)</th><th>Début 2026-2027</th><th></th></tr></thead>
         <tbody>
-          <tr><td><b>1re année</b></td><td><b>Stage de découverte · 4 sem. min.</b>Dans le monde de la santé</td><td>Missions en entreprise</td><td>21 juin 2027</td><td><a class="go-link" href="#stage-1a">Détails →</a></td></tr>
-          <tr><td><b>2e année</b></td><td><b>Stage à l'étranger · 16 sem. min.</b>Mémoire et soutenance en anglais</td><td><b>Mobilité internationale · 12 sem. (9 min.)</b>En 2e ou en 3e année</td><td>10 mai 2027</td><td><a class="go-link" href="#stage-2a">Détails →</a></td></tr>
-          <tr><td><b>3e année</b></td><td><b>Stage de fin d'études · 26 sem.</b>En entreprise ou en laboratoire</td><td>En entreprise</td><td>8 mars 2027</td><td><a class="go-link" href="#stage-3a">Détails →</a></td></tr>
+          <tr><td><b>1re année</b></td><td><b>Stage de découverte, 4 sem. min.</b>Dans le monde de la santé</td><td>Missions en entreprise</td><td>21 juin 2027</td><td><a class="go-link" href="#stage-1a">Détails</a></td></tr>
+          <tr><td><b>2e année</b></td><td><b>Stage à l'étranger, 16 sem. min.</b>Mémoire et soutenance en anglais</td><td><b>Mobilité internationale, 12 sem. (9 min.)</b>En 2e ou en 3e année</td><td>10 mai 2027</td><td><a class="go-link" href="#stage-2a">Détails</a></td></tr>
+          <tr><td><b>3e année</b></td><td><b>Stage de fin d'études, 26 sem.</b>En entreprise ou en laboratoire</td><td>En entreprise</td><td>8 mars 2027</td><td><a class="go-link" href="#stage-3a">Détails</a></td></tr>
         </tbody>
       </table>
     </div>
 
-    <h2 class="sub-title">Stage trouvé ? <em>Et maintenant</em></h2>
+    <h2 class="sub-title">Les démarches une fois le stage trouvé</h2>
     <ol class="proc">
       <li><b>Récupère les deux fiches sur EPREL</b><span>La fiche de liaison (infos de l'entreprise) et la fiche de validation (infos sur le stage). Remplis-les en parallèle.</span></li>
       <li><b>Fais valider ton stage</b><span>Envoie la fiche de validation au responsable des stages et attends sa validation avant de continuer.</span></li>
@@ -1207,14 +1187,14 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <li><b>Fais signer la convention</b><span>Toi, l'entreprise, le tuteur en entreprise, l'enseignant référent, puis la direction de l'école.</span></li>
     </ol>
 
-    <h2 class="sub-title">Bon <em>à savoir</em></h2>
+    <h2 class="sub-title">Bon à savoir</h2>
     <div class="points">
-        <article class="point" style="--c:#2457f5"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Validation préalable</h3><p>Le sujet est proposé par l'étudiant et validé avant le début du stage par le responsable des stages. Un stage non validé ne compte pas.</p></article>
-        <article class="point" style="--c:#0ba597"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.6c2.6.2 4.6 2 5.5 5.4"/></svg></div><h3>Double tutorat</h3><p>Un tuteur enseignant suit chaque stagiaire, en binôme avec le tuteur en entreprise.</p></article>
-        <article class="point" style="--c:#ff6a55"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 6.5A7 7 0 1 0 17 17.5M4 10h9M4 14h9"/></svg></div><h3>Droits et gratification</h3><p>Mêmes droits que les salariés (horaires, restauration, transports). Gratification obligatoire au-delà de 2 mois. Prolongation possible par avenant, jusqu'à +50 %.</p></article>
+        <article class="point" style="--c:#2457f5"><h3>Validation préalable</h3><p>Le sujet est proposé par l'étudiant et validé avant le début du stage par le responsable des stages. Un stage non validé ne compte pas.</p></article>
+        <article class="point" style="--c:#0ba597"><h3>Double tutorat</h3><p>Un tuteur enseignant suit chaque stagiaire, en binôme avec le tuteur en entreprise.</p></article>
+        <article class="point" style="--c:#ff6a55"><h3>Droits et gratification</h3><p>Mêmes droits que les salariés (horaires, restauration, transports). Gratification obligatoire au-delà de 2 mois. Prolongation possible par avenant, jusqu'à +50 %.</p></article>
     </div>
 
-    <h2 class="sub-title">Documents <em>utiles</em></h2>
+    <h2 class="sub-title">Documents utiles</h2>
     <div class="tbl-wrap">
       <table class="tbl tbl-inline">
         <thead><tr><th>Document</th><th>Où le trouver</th></tr></thead>
@@ -1222,53 +1202,51 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
           <tr><td><b>Fiche de liaison</b> (aussi en anglais) et <b>fiche de validation</b></td><td>EPREL, espace de la filière ITS</td></tr>
           <tr><td><b>Guide eStage</b> : conventions, dates, gratification, droits</td><td>EPREL et page d'accueil d'eStage (E-Campus)</td></tr>
           <tr><td><b>Vade-mecum des stages ITS</b>, grille d'évaluation, M3C, règlement des études</td><td>EPREL, espace de la filière ITS</td></tr>
-          <tr><td><b>Calendriers FISE / FISA</b> et emploi du temps</td><td>EPREL et <a href="https://edtits.org/fr/edt/ITS/" target="_blank" rel="noopener noreferrer">edtits.org ↗</a></td></tr>
-          <tr><td>Guide officiel des stages étudiants</td><td><a href="https://www.enseignementsup-recherche.gouv.fr/fr/guide-des-stages-etudiants-en-france-et-l-etranger-87533" target="_blank" rel="noopener noreferrer">enseignementsup-recherche.gouv.fr ↗</a></td></tr>
+          <tr><td><b>Calendriers FISE / FISA</b> et emploi du temps</td><td>EPREL et <a href="https://edtits.org/fr/edt/ITS/" target="_blank" rel="noopener noreferrer">edtits.org</a></td></tr>
+          <tr><td>Guide officiel des stages étudiants</td><td><a href="https://www.enseignementsup-recherche.gouv.fr/fr/guide-des-stages-etudiants-en-france-et-l-etranger-87533" target="_blank" rel="noopener noreferrer">enseignementsup-recherche.gouv.fr</a></td></tr>
         </tbody>
       </table>
     </div>
-    <p class="see">Une question ? Scolarité, responsable des stages, relations internationales, eStage : <a href="#contacts">tous les contacts →</a></p>
+    <p class="see">Une question ? Scolarité, responsable des stages, relations internationales, eStage : <a href="#contacts">tous les contacts</a></p>
     <p class="fineprint">D'après le règlement des études, le vade-mecum des stages ITS et le guide des stages FISE 2026-2027 de l'EPISEN. Les documents internes de l'école restent sur EPREL. Les dates peuvent évoluer : les communications officielles font référence.</p>
   </div>
 </section>
 
 <section class="section view" id="view-candidats" aria-labelledby="view-candidats-t">
   <div class="wrap">
-    <a href="#pour-qui" class="back">← Retour</a>
-    <span class="kicker">Futurs candidats</span>
-    <h1 class="section-title view-title" id="view-candidats-t" tabindex="-1">L'ingénierie <em>au service de la santé</em></h1>
+    <a href="#pour-qui" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-candidats-t" tabindex="-1">Pour les futurs candidats</h1>
     <div class="speech">
       <p class="lead-xl">Tu veux mettre le numérique au service de la santé ? Voici, en quelques mots et par des étudiants, ce qui t'attend dans la spécialité ITS de l'EPISEN.</p>
       <h3>Comment on y entre</h3>
-      <p>Par le <strong>concours CCINP</strong> après une classe préparatoire (TSI, MP, PC, PSI, MPI), <strong>sur dossier</strong> après un <strong>BUT</strong>, un BTS, une Licence 2 ou 3 ou un Master 1, ou par le concours Pass'Ingénieur après une licence maths-info ou maths-physique. Dans notre promo, beaucoup d'étudiants viennent de BUT. Détails sur la <a href="https://episen.u-pec.fr/admissions/candidater-en-cycle-ingenieur" target="_blank" rel="noopener noreferrer">page Candidater de l'EPISEN ↗</a>.</p>
+      <p>Par le <strong>concours CCINP</strong> après une classe préparatoire (TSI, MP, PC, PSI, MPI), <strong>sur dossier</strong> après un <strong>BUT</strong>, un BTS, une Licence 2 ou 3 ou un Master 1, ou par le concours Pass'Ingénieur après une licence maths-info ou maths-physique. Dans notre promo, beaucoup d'étudiants viennent de BUT. Détails sur la <a href="https://episen.u-pec.fr/admissions/candidater-en-cycle-ingenieur" target="_blank" rel="noopener noreferrer">page Candidater de l'EPISEN</a>.</p>
       <h3>Étudiant ou alternant</h3>
-      <p>La formation existe sous <strong>statut étudiant</strong> et en <strong>alternance</strong> (apprenti) : tu alternes école et entreprise, avec un salaire et sans frais de formation à ta charge. Voir la <a href="https://episen.u-pec.fr/formations/apprentissage" target="_blank" rel="noopener noreferrer">page Apprentissage de l'EPISEN ↗</a>.</p>
+      <p>La formation existe sous <strong>statut étudiant</strong> et en <strong>alternance</strong> (apprenti) : tu alternes école et entreprise, avec un salaire et sans frais de formation à ta charge. Voir la <a href="https://episen.u-pec.fr/formations/apprentissage" target="_blank" rel="noopener noreferrer">page Apprentissage de l'EPISEN</a>.</p>
       <h3>Combien ça coûte</h3>
       <p>C'est une école publique : environ <strong>630 € par an</strong> sous statut étudiant (2026-2027), et c'est <strong>gratuit pour les boursiers</strong>.</p>
       <h3>Ce que tu vas faire</h3>
-      <p>Trois années avec <a href="#formation">un stage chaque année</a>, dont un à l'étranger, deux parcours au choix (<a href="#specialite">IA&amp;D-S ou Cyber-S</a>) et de vrais projets dès la première année, comme les MESPI et les PoC. Pour voir concrètement à quoi ça ressemble : <a href="#projets">les projets des étudiants →</a></p>
+      <p>Trois années avec <a href="#formation">un stage chaque année</a>, dont un à l'étranger, deux parcours au choix (<a href="#specialite">IA&amp;D-S ou Cyber-S</a>) et des projets dès la première année, comme les MESPI et les PoC. Pour voir concrètement à quoi ça ressemble : <a href="#projets">les projets des étudiants</a></p>
     </div>
-    <p class="see">Programme complet et informations officielles : <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">formation ITS sur le site de l’EPISEN ↗</a></p>
+    <p class="see">Programme complet et informations officielles : <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">formation ITS sur le site de l’EPISEN</a></p>
   </div>
 </section>
 
 <section class="section view" id="view-entreprises" aria-labelledby="view-entreprises-t">
   <div class="wrap">
-    <a href="#pour-qui" class="back">← Retour</a>
-    <span class="kicker">Entreprises &amp; recruteurs</span>
-    <h1 class="section-title view-title" id="view-entreprises-t" tabindex="-1">Accueillir un <em>étudiant ITS</em></h1>
+    <a href="#pour-qui" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-entreprises-t" tabindex="-1">Accueillir un étudiant ITS</h1>
     <div class="speech">
       <p class="lead-xl">Vous souhaitez accueillir un étudiant de la spécialité ITS de l'EPISEN, en stage ou en alternance ? Voici l'essentiel.</p>
       <h3>Recruter un alternant</h3>
-      <p>La formation existe <strong>en alternance</strong> (apprentissage, ou FISA), en partenariat avec le <strong>CFA numiA</strong>. L'entreprise recrute l'apprenti et le contrat se monte avec le CFA : démarches et calendrier sur la <a href="https://episen.u-pec.fr/formations/apprentissage" target="_blank" rel="noopener noreferrer">page Apprentissage de l'EPISEN ↗</a>. À noter : l'apprenti doit effectuer une mobilité internationale de 12 semaines (9 minimum), à prévoir dès la signature du contrat.</p>
+      <p>La formation existe <strong>en alternance</strong> (apprentissage, ou FISA), en partenariat avec le <strong>CFA numiA</strong>. L'entreprise recrute l'apprenti et le contrat se monte avec le CFA : démarches et calendrier sur la <a href="https://episen.u-pec.fr/formations/apprentissage" target="_blank" rel="noopener noreferrer">page Apprentissage de l'EPISEN</a>. À noter : l'apprenti doit effectuer une mobilité internationale de 12 semaines (9 minimum), à prévoir dès la signature du contrat.</p>
       <h3>Accueillir un stagiaire</h3>
-      <p>Trois périodes possibles : un stage de découverte dans le monde de la santé en 1re année, un stage à l'étranger en 2e année et le stage de fin d'études en 3e année. Durées, dates 2026-2027, consignes et gratification : <a href="#infos-stages">page Stages →</a></p>
+      <p>Trois périodes possibles : un stage de découverte dans le monde de la santé en 1re année, un stage à l'étranger en 2e année et le stage de fin d'études en 3e année. Durées, dates 2026-2027, consignes et gratification : <a href="#infos-stages">page Stages</a></p>
       <h3>Votre rôle de tuteur</h3>
       <p>Avant le stage, vous complétez la fiche de liaison (existe en anglais) et validez les missions avec l'étudiant. Pendant le stage, un tuteur enseignant le suit avec vous. À la fin, vous remplissez une grille d'évaluation notée de A à E (compétences techniques, travail accompli, autonomie, comportement) et vous êtes invité à la soutenance pour les stages de 2e et 3e année.</p>
     </div>
     <div class="cta-row"><a class="btn btn-primary" href="#" data-contact="Offre de stage ou d'alternance">Proposer une offre aux étudiants</a><a class="btn btn-ghost" href="#contacts">Tous les contacts</a></div>
 
-    <h2 class="sub-title">Ils accueillent <em>des étudiants ITS</em></h2>
+    <h2 class="sub-title">Les structures qui accueillent des étudiants ITS</h2>
     <p class="section-sub">Une liste remplie par les étudiants : entreprises qui ont accueilli des stagiaires ou des alternants. Utile aux FISA qui cherchent une alternance comme aux FISE qui cherchent un stage.</p>
     <div class="ent-tools">
       <div class="chips" id="ent-chips" role="group" aria-label="Filtrer les entreprises"></div>
@@ -1280,9 +1258,8 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section view" id="view-ing1" aria-labelledby="view-ing1-t">
   <div class="wrap">
-    <a href="#pour-qui" class="back">← Retour</a>
-    <span class="kicker">Étudiants en ING1</span>
-    <h1 class="section-title view-title" id="view-ing1-t" tabindex="-1">Bien vivre <em>ta première année</em></h1>
+    <a href="#pour-qui" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-ing1-t" tabindex="-1">Ta première année en ITS</h1>
     <div class="speech">
       <p class="lead-xl">Bienvenue en ITS ! La première année passe vite : voici, de la part des promos précédentes, les trois choses à ne pas rater.</p>
       <h3>Trouve l'inspiration, puis partage ton projet</h3>
@@ -1290,7 +1267,7 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <h3>Prépare ton choix de parcours</h3>
       <p>En 2e année, tu suivras l'axe <strong>IA&amp;D-S</strong> ou <strong>Cyber-S</strong>. Compare dès maintenant <a href="#specialite">leurs unités d'enseignement</a> et pose tes questions <a href="#contacts">aux 2e année</a>.</p>
       <h3>Anticipe ton stage</h3>
-      <p>En fin d'année, tu feras un stage de découverte dans le monde de la santé. Les places partent vite : commence à chercher tôt. <a href="#stage-1a">Tout sur le stage de 1re année →</a></p>
+      <p>En fin d'année, tu feras un stage de découverte dans le monde de la santé. Les places partent vite : commence à chercher tôt. <a href="#stage-1a">Tout sur le stage de 1re année</a></p>
     </div>
   </div>
 </section>
@@ -1298,9 +1275,8 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section view" id="view-stage1a" aria-labelledby="view-stage1a-t">
   <div class="wrap">
-    <a href="#formation" class="back">← Retour</a>
-    <span class="kicker">Stage de 1re année</span>
-    <h1 class="section-title view-title" id="view-stage1a-t" tabindex="-1">Découvrir <em>le monde de la santé</em></h1>
+    <a href="#formation" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-stage1a-t" tabindex="-1">Le stage de 1re année</h1>
     <div class="speech">
       <p class="lead-xl">Ton premier stage n'est pas un stage technique : c'est une immersion dans le monde de la santé, pour comprendre de l'intérieur les besoins de ceux pour qui tu vas concevoir des solutions.</p>
       <h3>Ce qui est attendu</h3>
@@ -1308,59 +1284,58 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <p>Les apprentis (FISA) sont en entreprise : leurs missions sont définies avec l'entreprise.</p>
     </div>
 
-    <h2 class="sub-title">Où faire <em>son stage ?</em></h2>
-    <p class="section-sub">Les lieux qui ont déjà accueilli des étudiants ITS en 1re année, partagés par les étudiants. Les lignes marquées « Piste » sont de vraies structures qui recrutent des stagiaires, repérées en ligne : elles n'ont pas forcément déjà accueilli d'ITS.</p>
+    <h2 class="sub-title">Où faire son stage ?</h2>
+    <p class="section-sub">Les lieux qui ont déjà accueilli des étudiants ITS en 1re année, partagés par les étudiants. Les lignes marquées « Piste » sont des structures qui recrutent des stagiaires, repérées en ligne : elles n'ont pas forcément déjà accueilli d'ITS.</p>
     <div class="ent-tools"><span></span><a class="btn btn-primary btn-sm" href="#ajouter-entreprise" data-stage-add>+ Partager mon stage</a></div>
     <div data-stage-list="s1"></div>
-    <p class="see">Convention, documents et contacts : <a href="#infos-stages">page Stages →</a></p>
+    <p class="see">Convention, documents et contacts : <a href="#infos-stages">page Stages</a></p>
     <p class="fineprint">D'après le vade-mecum des stages ITS et le guide des stages FISE 2026-2027.</p>
   </div>
 </section>
 
 <section class="section view" id="view-stage2a" aria-labelledby="view-stage2a-t">
   <div class="wrap">
-    <a href="#formation" class="back">← Retour</a>
-    <span class="kicker">Stage de 2e année</span>
-    <h1 class="section-title view-title" id="view-stage2a-t" tabindex="-1">Un stage <em>à l'étranger</em></h1>
+    <a href="#formation" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-stage2a-t" tabindex="-1">Le stage à l'étranger</h1>
     <div class="speech">
       <p class="lead-xl">Le stage de 2e année, c'est l'aventure internationale de la formation : mettre en pratique ce que tu as appris, dans une autre culture et en anglais.</p>
       <h3>Ce qui est attendu</h3>
       <p><strong>Au moins 16 semaines</strong>, à partir du <strong>10 mai 2027</strong>, en entreprise ou dans un organisme de recherche, de préférence <strong>à l'étranger</strong> chez un partenaire (pays non francophones privilégiés). Le stage se conclut par un <strong>mémoire et une soutenance en anglais</strong>. En alternance (FISA), la mobilité internationale est de 12 semaines (9 minimum), en 2e ou en 3e année, hors périodes de cours.</p>
       <h3>Préparer son départ</h3>
-      <p>Commence ta recherche dès la rentrée : parle aux ITS3 et aux diplômés, récupère leurs contacts et sollicite le BDE. Destinations fréquentes : Vietnam, Thaïlande, Malaisie, Canada, mais aussi Corée du Sud, Espagne, Portugal, Italie, Allemagne, Suède, Brésil… Avant de partir : assurance avec rapatriement, inscription sur <a href="https://pastel.diplomatie.gouv.fr/fildariane/dyn/public/login.html" target="_blank" rel="noopener noreferrer">Ariane ↗</a>, formulaires de mobilité sur MoveOn (UPEC) et, en Europe, carte européenne d'assurance maladie.</p>
+      <p>Commence ta recherche dès la rentrée : parle aux ITS3 et aux diplômés, récupère leurs contacts et sollicite le BDE. Destinations fréquentes : Vietnam, Thaïlande, Malaisie, Canada, mais aussi Corée du Sud, Espagne, Portugal, Italie, Allemagne, Suède, Brésil… Avant de partir : assurance avec rapatriement, inscription sur <a href="https://pastel.diplomatie.gouv.fr/fildariane/dyn/public/login.html" target="_blank" rel="noopener noreferrer">Ariane</a>, formulaires de mobilité sur MoveOn (UPEC) et, en Europe, carte européenne d'assurance maladie.</p>
       <h3>Bon à savoir</h3>
       <p>Le <strong>TOEIC (785 minimum)</strong> est obligatoire pour le diplôme : l'école finance une session au semestre 4. Tu peux aussi remplacer le stage par <a href="#semestre-etranger">un semestre dans une université partenaire ↓</a>.</p>
       <h3>Financer ton séjour : l'aide AMI</h3>
       <p>L'UPEC verse une <strong>aide à la mobilité internationale (AMI)</strong> pour les <strong>stages obligatoires à l'étranger</strong> comme pour les <strong>semestres d'études</strong>, dès 2 mois de séjour : de l'ordre de <strong>350 à 400 € par mois</strong> (en Europe, l'aide Erasmus+ va de 270 à 520 € par mois selon le pays). Environ 70 % sont versés au départ et le reste au retour. L'aide n'est pas automatique : elle dépend du budget et d'un classement.</p>
-      <p><strong>Comment faire :</strong> une fois ton projet validé par l'école, remplis d'abord ta <strong>déclaration de mobilité</strong> sur le portail MoveOn de l'UPEC, puis le formulaire de demande d'aide pendant la période de candidature (avec ta convention de stage et ton attestation de responsabilité civile à l'étranger). Les appels ont lieu plusieurs fois par an selon la date de départ : surveille-les dès la rentrée. <a href="https://www.u-pec.fr/fr/etudiant-e/actualites/aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Aide à la mobilité internationale (UPEC) ↗</a> · <a href="https://www.u-pec.fr/fr/etudiant-e/partir-a-l-etranger/aides-financieres/suis-je-eligible-a-une-aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Suis-je éligible ? ↗</a> · <a href="https://www.u-pec.fr/fr/etudiant-e/partir-a-l-etranger/aides-financieres/quand-faire-ma-demande-en-ligne-d-aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Quand faire ma demande ? ↗</a></p>
+      <p><strong>Comment faire :</strong> une fois ton projet validé par l'école, remplis d'abord ta <strong>déclaration de mobilité</strong> sur le portail MoveOn de l'UPEC, puis le formulaire de demande d'aide pendant la période de candidature (avec ta convention de stage et ton attestation de responsabilité civile à l'étranger). Les appels ont lieu plusieurs fois par an selon la date de départ : surveille-les dès la rentrée. <a href="https://www.u-pec.fr/fr/etudiant-e/actualites/aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Aide à la mobilité internationale (UPEC)</a>, <a href="https://www.u-pec.fr/fr/etudiant-e/partir-a-l-etranger/aides-financieres/suis-je-eligible-a-une-aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Suis-je éligible ?</a>, <a href="https://www.u-pec.fr/fr/etudiant-e/partir-a-l-etranger/aides-financieres/quand-faire-ma-demande-en-ligne-d-aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Quand faire ma demande ?</a></p>
     </div>
 
-    <h2 class="sub-title" id="semestre-etranger">Option : un semestre <em>à l'étranger</em></h2>
+    <h2 class="sub-title" id="semestre-etranger">Option : un semestre à l'étranger</h2>
     <div class="speech">
       <p>Au lieu du stage, tu peux passer <strong>un semestre (environ 6 mois) dans une université partenaire</strong>, au semestre 4 et/ou 5. Le semestre, stage compris, est validé si tu valides les crédits (ECTS) correspondants dans l'université d'accueil. Avant de te lancer, vérifie les programmes et les dates, puis parles-en au responsable des relations internationales de la filière.</p>
     </div>
     <div class="unis">
       <article class="uni">
-        <div class="uni-head"><span class="uni-flag" aria-hidden="true">🇻🇳</span><div><h3>HUST · Hanoi University of Science and Technology</h3><span>Hanoï, Vietnam · partenaire de l'EPISEN</span></div></div>
+        <div class="uni-head"><span class="uni-flag" aria-hidden="true">🇻🇳</span><div><h3>HUST, Hanoi University of Science and Technology</h3><span>Hanoï, Vietnam, partenaire de l'EPISEN</span></div></div>
         <p>Programmes en anglais : <strong>Global ICT</strong>, <strong>Data Science &amp; AI</strong> et <strong>Cyber Security</strong>, idéaux pour IA&amp;D-S comme pour Cyber-S.</p><p class="uni-dates"><b>Spring Exchange 2027</b> : nomination par l'école le 1er octobre 2026, candidature avant le 15 octobre 2026, réponse du 20 octobre au 20 novembre, orientation du 18 au 22 janvier, début des cours le 25 janvier 2027.</p>
-        <div class="uni-links"><a href="https://hust.edu.vn/en/" target="_blank" rel="noopener noreferrer">Site de HUST ↗</a></div>
+        <div class="uni-links"><a href="https://hust.edu.vn/en/" target="_blank" rel="noopener noreferrer">Site de HUST</a></div>
       </article>
       <article class="uni">
-        <div class="uni-head"><span class="uni-flag" aria-hidden="true">🇧🇷</span><div><h3>UFOP · Universidade Federal de Ouro Preto</h3><span>Ouro Preto, Minas Gerais, Brésil</span></div></div>
+        <div class="uni-head"><span class="uni-flag" aria-hidden="true">🇧🇷</span><div><h3>UFOP, Universidade Federal de Ouro Preto</h3><span>Ouro Preto, Minas Gerais, Brésil</span></div></div>
         <p>Deux possibilités : un <strong>semestre d'études</strong> (cours surtout en portugais, niveau intermédiaire recommandé) ou un <strong>projet académique</strong> (recherche, stage, projet) ouvert aux francophones et anglophones. Logement en « républiques » étudiantes, restaurant universitaire à petit prix. Visa étudiant obligatoire au-delà de 90 jours.</p><p class="uni-dates"><b>Projets académiques 2027</b> : candidature avant le 30 novembre 2026 (départs de février à juillet 2027) ou avant le 31 mai 2027 (départs de juillet à décembre). Pas de financement de l'UFOP, sauf accord de réciprocité.</p>
-        <div class="uni-links"><a href="https://www.dri.ufop.br/en" target="_blank" rel="noopener noreferrer">Relations internationales UFOP ↗</a> · <a href="mailto:international@ufop.edu.br">international@ufop.edu.br</a></div>
+        <div class="uni-links"><a href="https://www.dri.ufop.br/en" target="_blank" rel="noopener noreferrer">Relations internationales UFOP</a>, <a href="mailto:international@ufop.edu.br">international@ufop.edu.br</a></div>
       </article>
       <article class="uni">
         <div class="uni-head"><span class="uni-flag" aria-hidden="true">🇪🇺</span><div><h3>Réseau européen AURORA</h3><span>Universités partenaires de l'UPEC</span></div></div>
         <p>Vrije Universiteit Amsterdam (Pays-Bas), Universitat Rovira i Virgili (Espagne), University of Iceland (Islande), Universität Innsbruck (Autriche), University of Duisburg-Essen (Allemagne), Palacký University Olomouc (Tchéquie), University of Naples Federico II (Italie), Copenhagen Business School (Danemark).</p><p class="uni-dates">À toi de vérifier la compatibilité des programmes et le calendrier.</p>
-        <div class="uni-links"><a href="https://www.u-pec.fr/fr/international/aurora/opportunites-etudiants" target="_blank" rel="noopener noreferrer">Opportunités AURORA ↗</a></div>
+        <div class="uni-links"><a href="https://www.u-pec.fr/fr/international/aurora/opportunites-etudiants" target="_blank" rel="noopener noreferrer">Opportunités AURORA</a></div>
       </article>
     </div>
     <p class="fineprint">D'après la pré-rentrée ITS2 2026-2027 et les documents de l'UFOP (projets académiques 2027, fiche 2026). Cette liste n'est pas exhaustive : d'autres partenaires existent sûrement, renseigne-toi auprès des relations internationales.</p>
 
     <div class="passport">
       <div>
-        <h3>Le passeport international, <em>pour valoriser tes expériences</em></h3>
+        <h3>Le passeport international, pour valoriser tes expériences</h3>
         <p>Au-delà du stage, les expériences internationales sont reconnues tout au long de la formation.</p>
       </div>
       <ul class="pass-list">
@@ -1371,33 +1346,32 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       </ul>
     </div>
 
-    <h2 class="sub-title">Où partir <em>en stage ?</em></h2>
+    <h2 class="sub-title">Où partir en stage ?</h2>
     <p class="section-sub">Les structures à l'étranger qui ont déjà accueilli des étudiants ITS. Rémunération et télétravail sont indicatifs ; à l'étranger, la gratification n'est pas obligatoire.</p>
     <div class="ent-tools"><span></span><a class="btn btn-primary btn-sm" href="#ajouter-entreprise" data-stage-add>+ Partager mon stage</a></div>
     <div data-stage-list="s2"></div>
-    <p class="see">Convention, documents et contacts : <a href="#infos-stages">page Stages →</a></p>
+    <p class="see">Convention, documents et contacts : <a href="#infos-stages">page Stages</a></p>
     <p class="fineprint">D'après le vade-mecum des stages ITS, le règlement des études, le guide des stages FISE 2026-2027 et la pré-rentrée ITS2 2026-2027.</p>
   </div>
 </section>
 
 <section class="section view" id="view-stage3a" aria-labelledby="view-stage3a-t">
   <div class="wrap">
-    <a href="#formation" class="back">← Retour</a>
-    <span class="kicker">Stage de 3e année</span>
-    <h1 class="section-title view-title" id="view-stage3a-t" tabindex="-1">Le stage <em>de fin d'études</em></h1>
+    <a href="#formation" class="back">Retour</a>
+    <h1 class="section-title view-title" id="view-stage3a-t" tabindex="-1">Le stage de fin d'études</h1>
     <div class="speech">
-      <p class="lead-xl">Dernière marche avant le diplôme : une vraie mission d'ingénieur, en entreprise ou en laboratoire, pour appréhender le métier dans sa globalité.</p>
+      <p class="lead-xl">Dernière marche avant le diplôme : une mission d'ingénieur, en entreprise ou en laboratoire, pour appréhender le métier dans sa globalité.</p>
       <h3>Ce qui est attendu</h3>
       <p><strong>26 semaines</strong> au semestre 6, à partir du <strong>8 mars 2027</strong>, en entreprise ou en <strong>laboratoire de recherche</strong>, sur une mission qui élargit tes compétences sous un angle concret.</p>
       <h3>L'évaluation</h3>
       <p>Un <strong>mémoire</strong> (avec un résumé en anglais) qui présente l'entreprise et ton travail par rapport au cahier des charges, puis une <strong>soutenance</strong> devant un jury composé de tes tuteurs et d'au moins un autre enseignant. Quatre notes : l'entreprise, le mémoire, la soutenance et l'anglais.</p>
     </div>
 
-    <h2 class="sub-title">Où faire <em>son stage de fin d'études ?</em></h2>
-    <p class="section-sub">Les entreprises et laboratoires qui ont déjà accueilli des étudiants ITS en fin d'études. Les lignes marquées « Piste » sont de vraies structures qui recrutent des stagiaires, repérées en ligne : elles n'ont pas forcément déjà accueilli d'ITS.</p>
+    <h2 class="sub-title">Où faire son stage de fin d'études ?</h2>
+    <p class="section-sub">Les entreprises et laboratoires qui ont déjà accueilli des étudiants ITS en fin d'études. Les lignes marquées « Piste » sont des structures qui recrutent des stagiaires, repérées en ligne : elles n'ont pas forcément déjà accueilli d'ITS.</p>
     <div class="ent-tools"><span></span><a class="btn btn-primary btn-sm" href="#ajouter-entreprise" data-stage-add>+ Partager mon stage</a></div>
     <div data-stage-list="s3"></div>
-    <p class="see">Convention, documents et contacts : <a href="#infos-stages">page Stages →</a></p>
+    <p class="see">Convention, documents et contacts : <a href="#infos-stages">page Stages</a></p>
     <p class="fineprint">D'après le vade-mecum des stages ITS et le guide des stages FISE 2026-2027.</p>
   </div>
 </section>
@@ -1405,9 +1379,8 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 
 <section class="section view" id="view-apres" aria-labelledby="view-apres-t">
   <div class="wrap">
-    <a href="#" class="back">← Retour à l'accueil</a>
-    <span class="kicker">Après l'école</span>
-    <h1 class="section-title view-title" id="view-apres-t" tabindex="-1">Et après <em>le diplôme ?</em></h1>
+    <a href="#" class="back">Retour à l'accueil</a>
+    <h1 class="section-title view-title" id="view-apres-t" tabindex="-1">Après le diplôme</h1>
     <div class="speech">
       <p class="lead-xl">Le diplôme d'ingénieur ITS ouvre plusieurs voies. On peut travailler tout de suite, faire de la recherche avec un doctorat, ou compléter sa formation.</p>
       <h3>Travailler</h3>
@@ -1421,71 +1394,69 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <h3>Compléter sa formation</h3>
       <p>Après un diplôme d'ingénieur, on peut aussi suivre un mastère spécialisé ou un master pour se spécialiser davantage, par exemple en management de la santé ou en recherche.</p>
     </div>
-    <p class="see">Tous les sites cités et d'autres ressources : <a href="#liens-utiles">page Liens utiles →</a></p>
+    <p class="see">Tous les sites cités et d'autres ressources : <a href="#liens-utiles">page Liens utiles</a></p>
     <p class="fineprint">Informations générales, à vérifier auprès de l'école, de l'UPEC et des sites officiels.</p>
   </div>
 </section>
 
 <section class="section view" id="view-liens" aria-labelledby="view-liens-t">
   <div class="wrap">
-    <a href="#" class="back">← Retour à l'accueil</a>
-    <span class="kicker">Liens utiles</span>
-    <h1 class="section-title view-title" id="view-liens-t" tabindex="-1">Les liens <em>qui servent</em></h1>
+    <a href="#" class="back">Retour à l'accueil</a>
+    <h1 class="section-title view-title" id="view-liens-t" tabindex="-1">Liens utiles</h1>
     <p class="lead-xl">Les sites officiels pour financer ton stage, trouver un emploi et préparer une thèse.</p>
 
-    <h2 class="sub-title">Financer son stage <em>à l'étranger</em></h2>
+    <h2 class="sub-title">Financer son stage à l'étranger</h2>
     <div class="tbl-wrap"><table class="tbl tbl-inline">
       <thead><tr><th>Aide</th><th>Pour qui</th><th>Lien</th></tr></thead>
       <tbody>
-        <tr><td><b>Aide à la mobilité internationale (AMI)</b></td><td>Étudiants boursiers. Demande auprès de l'école.</td><td><a href="https://www.etudiant.gouv.fr/fr/bourses-erasmus-et-aide-la-mobilite-internationale-ami-67" target="_blank" rel="noopener noreferrer">etudiant.gouv.fr ↗</a></td></tr>
-        <tr><td><b>Erasmus+</b></td><td>Stage ou études en Europe et dans les pays partenaires.</td><td><a href="https://info.erasmusplus.fr" target="_blank" rel="noopener noreferrer">info.erasmusplus.fr ↗</a></td></tr>
-        <tr><td><b>Bourses et logement</b></td><td>Dossier social étudiant, bourse sur critères sociaux.</td><td><a href="https://messervices.etudiant.gouv.fr" target="_blank" rel="noopener noreferrer">messervices.etudiant.gouv.fr ↗</a></td></tr>
+        <tr><td><b>Aide à la mobilité internationale (AMI)</b></td><td>Étudiants boursiers. Demande auprès de l'école.</td><td><a href="https://www.etudiant.gouv.fr/fr/bourses-erasmus-et-aide-la-mobilite-internationale-ami-67" target="_blank" rel="noopener noreferrer">etudiant.gouv.fr</a></td></tr>
+        <tr><td><b>Erasmus+</b></td><td>Stage ou études en Europe et dans les pays partenaires.</td><td><a href="https://info.erasmusplus.fr" target="_blank" rel="noopener noreferrer">info.erasmusplus.fr</a></td></tr>
+        <tr><td><b>Bourses et logement</b></td><td>Dossier social étudiant, bourse sur critères sociaux.</td><td><a href="https://messervices.etudiant.gouv.fr" target="_blank" rel="noopener noreferrer">messervices.etudiant.gouv.fr</a></td></tr>
       </tbody>
     </table></div>
-    <p class="see">Les aides de l'école et les démarches : demande au service des relations internationales, voir <a href="#contacts">Contacts →</a></p>
+    <p class="see">Les aides de l'école et les démarches : demande au service des relations internationales, voir <a href="#contacts">Contacts</a></p>
 
-    <h2 class="sub-title">Trouver un stage <em>ou un emploi</em></h2>
+    <h2 class="sub-title">Trouver un stage ou un emploi</h2>
     <div class="tbl-wrap"><table class="tbl tbl-inline">
       <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
       <tbody>
-        <tr><td><a href="https://www.1jeune1solution.gouv.fr" target="_blank" rel="noopener noreferrer">1jeune1solution.gouv.fr ↗</a></td><td>Offres de stage, d'alternance et d'emploi, aides pour les jeunes.</td></tr>
-        <tr><td><a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">apec.fr ↗</a></td><td>Offres pour cadres et jeunes diplômés, conseils pour le premier emploi.</td></tr>
+        <tr><td><a href="https://www.1jeune1solution.gouv.fr" target="_blank" rel="noopener noreferrer">1jeune1solution.gouv.fr</a></td><td>Offres de stage, d'alternance et d'emploi, aides pour les jeunes.</td></tr>
+        <tr><td><a href="https://www.apec.fr" target="_blank" rel="noopener noreferrer">apec.fr</a></td><td>Offres pour cadres et jeunes diplômés, conseils pour le premier emploi.</td></tr>
       </tbody>
     </table></div>
 
-    <h2 class="sub-title">Recherche <em>et doctorat</em></h2>
+    <h2 class="sub-title">Recherche et doctorat</h2>
     <div class="tbl-wrap"><table class="tbl tbl-inline">
       <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
       <tbody>
-        <tr><td><a href="https://theses.fr" target="_blank" rel="noopener noreferrer">theses.fr ↗</a></td><td>Les thèses en cours et soutenues en France, par sujet et par laboratoire.</td></tr>
-        <tr><td><a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">abg.asso.fr ↗</a></td><td>Offres de thèse et d'emploi pour doctorants et docteurs.</td></tr>
-        <tr><td><a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT, dispositif CIFRE ↗</a></td><td>Faire sa thèse salarié d'une entreprise, avec un laboratoire.</td></tr>
-        <tr><td><a href="https://www.en.u-pec.fr/en/doctoral-studies" target="_blank" rel="noopener noreferrer">Doctorat à l'UPEC ↗</a></td><td>Les écoles doctorales et l'inscription en thèse à l'UPEC.</td></tr>
+        <tr><td><a href="https://theses.fr" target="_blank" rel="noopener noreferrer">theses.fr</a></td><td>Les thèses en cours et soutenues en France, par sujet et par laboratoire.</td></tr>
+        <tr><td><a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">abg.asso.fr</a></td><td>Offres de thèse et d'emploi pour doctorants et docteurs.</td></tr>
+        <tr><td><a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT, dispositif CIFRE</a></td><td>Faire sa thèse salarié d'une entreprise, avec un laboratoire.</td></tr>
+        <tr><td><a href="https://www.en.u-pec.fr/en/doctoral-studies" target="_blank" rel="noopener noreferrer">Doctorat à l'UPEC</a></td><td>Les écoles doctorales et l'inscription en thèse à l'UPEC.</td></tr>
       </tbody>
     </table></div>
 
-    <h2 class="sub-title">Lire des articles <em>scientifiques</em></h2>
+    <h2 class="sub-title">Lire des articles scientifiques</h2>
     <div class="tbl-wrap"><table class="tbl tbl-inline">
       <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
       <tbody>
-        <tr><td><a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener noreferrer">PubMed ↗</a></td><td>La base de référence des articles en santé et en biomédical.</td></tr>
-        <tr><td><a href="https://hal.science" target="_blank" rel="noopener noreferrer">HAL ↗</a></td><td>Les articles et thèses de la recherche française, en accès libre.</td></tr>
-        <tr><td><a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a></td><td>Moteur de recherche d'articles, toutes disciplines.</td></tr>
+        <tr><td><a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" rel="noopener noreferrer">PubMed</a></td><td>La base de référence des articles en santé et en biomédical.</td></tr>
+        <tr><td><a href="https://hal.science" target="_blank" rel="noopener noreferrer">HAL</a></td><td>Les articles et thèses de la recherche française, en accès libre.</td></tr>
+        <tr><td><a href="https://scholar.google.com" target="_blank" rel="noopener noreferrer">Google Scholar</a></td><td>Moteur de recherche d'articles, toutes disciplines.</td></tr>
       </tbody>
     </table></div>
-    <p class="see">Un lien à ajouter ? <a href="#" data-contact="Proposition de lien utile">Propose-le →</a></p>
+    <p class="see">Un lien à ajouter ? <a href="#" data-contact="Proposition de lien utile">Propose-le</a></p>
     <p class="fineprint">Liens vers des sites officiels ou de référence. Les montants et conditions des aides changent chaque année : vérifie sur le site concerné.</p>
   </div>
 </section>
 
 <section class="section view" id="contacts-view" aria-labelledby="contacts-title">
   <div class="wrap">
-    <a href="#" class="back">← Retour à l'accueil</a>
-    <span class="kicker">Contacts</span>
-    <h1 class="section-title view-title" id="contacts-title" tabindex="-1">Échanger avec <em>les étudiants ITS</em></h1>
+    <a href="#" class="back">Retour à l'accueil</a>
+    <h1 class="section-title view-title" id="contacts-title" tabindex="-1">Échanger avec les étudiants ITS</h1>
     <p class="section-sub">Écris aux étudiants de l'année qui t'intéresse (ton message arrive à l'équipe du site, qui le transmet), ou trouve le bon interlocuteur dans le tableau ci-dessous.</p>
     <div class="contact-grid" id="contact-grid"></div>
-    <h2 class="sub-title">Qui <em>contacter ?</em></h2>
+    <h2 class="sub-title">Qui contacter ?</h2>
     <div class="tbl-wrap">
       <table class="tbl">
         <thead><tr><th>Pour…</th><th>Contact</th></tr></thead>
@@ -1494,9 +1465,9 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
           <tr><td><b>Convention de stage, responsabilité civile</b></td><td>Scolarité ITS : <a href="mailto:scolarite-its.episen@u-pec.fr">scolarite-its.episen@u-pec.fr</a></td></tr>
           <tr><td><b>Partir à l'étranger, aides à la mobilité</b></td><td>Le responsable des relations internationales de la filière ITS (coordonnées sur EPREL)</td></tr>
           <tr><td><b>Un problème sur eStage</b></td><td><a href="mailto:sos-estage@u-pec.fr">sos-estage@u-pec.fr</a></td></tr>
-          <tr><td><b>Recruter un alternant</b></td><td>CFA numiA : <a href="https://episen.u-pec.fr/formations/apprentissage" target="_blank" rel="noopener noreferrer">démarches sur la page Apprentissage de l’EPISEN ↗</a></td></tr>
+          <tr><td><b>Recruter un alternant</b></td><td>CFA numiA : <a href="https://episen.u-pec.fr/formations/apprentissage" target="_blank" rel="noopener noreferrer">démarches sur la page Apprentissage de l’EPISEN</a></td></tr>
           <tr><td><b>Un partenariat avec l'école</b></td><td>EPISEN : <a href="mailto:episen@u-pec.fr">episen@u-pec.fr</a></td></tr>
-          <tr><td><b>Admissions, programme officiel</b></td><td><a href="https://episen.u-pec.fr/admissions/candidater-en-cycle-ingenieur" target="_blank" rel="noopener noreferrer">Candidater ↗</a> · <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">Formation ITS ↗</a></td></tr>
+          <tr><td><b>Admissions, programme officiel</b></td><td><a href="https://episen.u-pec.fr/admissions/candidater-en-cycle-ingenieur" target="_blank" rel="noopener noreferrer">Candidater</a>, <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">Formation ITS</a></td></tr>
           <tr><td><b>Proposer une offre, une idée ou un projet</b></td><td>L'équipe du site, Valentin Auger (2e année ITS) : <a href="#" data-contact="Message pour Projets ITS">écrire un message</a></td></tr>
           <tr><td><b>Signaler un contenu</b></td><td><a href="#" data-contact="Signalement d'un contenu">Envoyer un signalement</a></td></tr>
         </tbody>
@@ -1512,7 +1483,7 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
       <div>
         <a href="#" class="logo"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h4l2-4 3 9 3-12 2.5 7H22"/></svg></span>Projets ITS</a>
         <p>La vitrine des projets étudiants de la spécialité ITS, Ingénierie et Technologies pour la Santé : IA&amp;D-S et Cyber-S.</p>
-        <span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 20 5v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Politique de sécurité stricte · sans publicité ni outil de suivi</span>
+        <span class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 20 5v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Politique de sécurité stricte, sans publicité ni outil de suivi</span>
       </div>
       <nav class="foot-links" aria-label="Liens du pied de page">
         <a href="#projets">Projets</a>
@@ -1522,11 +1493,11 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
         <a href="#contacts">Contacts</a>
         <a href="#ajouter">Ajouter mon projet</a>
         <a href="#" data-contact="Signalement d'un contenu">Signaler un contenu</a>
-        <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">Formation ITS (site officiel) ↗</a>
+        <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">Formation ITS (site officiel)</a>
       </nav>
     </div>
     <div class="foot-bottom">
-      <span>Initiative étudiante de la filière ITS – EPISEN – UPEC · site non officiel</span>
+      <span>Initiative étudiante de la filière ITS – EPISEN – UPEC, site non officiel</span>
       <span>Créé par Valentin Auger (PIP 2026)</span>
     </div>
   </div>
@@ -1871,18 +1842,18 @@ function render(){
           <div class="meta">${p.domaine?`<span class="dot"></span>${esc(p.domaine)}`:""}${p.domaine&&(p.annee||p.ex)?`<span aria-hidden="true">·</span>`:""}${p.ex?"Sujet exemple":esc(p.annee)}</div>
           <h3>${esc(p.nom)}</h3>
           ${sum?`<p>${esc(sum)}</p>`:""}
-          <div class="card-foot"><div class="tags">${splitList(p.technos).slice(0,3).map(t=>`<span class="tag">${esc(clip(t,28))}</span>`).join("")}</div><span class="go" aria-hidden="true">→</span></div>
+          <div class="card-foot"><div class="tags">${splitList(p.technos).slice(0,3).map(t=>`<span class="tag">${esc(clip(t,28))}</span>`).join("")}</div></div>
         </div>
       </a>
     </article>`;
   }).join("")
   + (VISIBLE.length ? "" : `<div class="empty"><b>Aucun projet trouvé</b>Essaie un autre mot-clé ou retire un filtre.<br><button type="button" class="link-btn" data-reset>Réinitialiser les filtres</button></div>`)
-  + `<a class="add-card" href="#ajouter"><div><div class="plus" aria-hidden="true">+</div>Ton projet n'est pas encore là ?<br>Ajoute-le en 2 minutes.</div></a>`
-  + (shown.length<VISIBLE.length ? `<div class="more-wrap"><button type="button" class="btn btn-ghost" data-show-all>Voir les ${VISIBLE.length-shown.length} autres projets ↓</button></div>` : "");
+  + `<a class="add-card" href="#ajouter"><div><div class="plus" aria-hidden="true">+</div>Ton projet n'est pas encore là ?<br>Ajoute-le avec le formulaire.</div></a>`
+  + (shown.length<VISIBLE.length ? `<div class="more-wrap"><button type="button" class="btn btn-ghost" data-show-all>Voir les ${VISIBLE.length-shown.length} autres projets</button></div>` : "");
   g.setAttribute("aria-busy","false");
   const active = state.q||state.parcours||state.type||state.dom||state.year;
   const nr=ALL.filter(p=>!p.ex).length, ne=ALL.length-nr, vr=VISIBLE.filter(p=>!p.ex).length, ve=VISIBLE.length-vr;
-  $("#count").textContent = (active ? `${plural(vr,"projet")} sur ${nr}` : plural(nr,"projet")) + ((active?ve:ne) ? ` · ${plural(active?ve:ne,"exemple")} de sujet` : "");
+  $("#count").textContent = (active ? `${plural(vr,"projet")} sur ${nr}` : plural(nr,"projet")) + ((active?ve:ne) ? `, ${plural(active?ve:ne,"exemple")} de sujet` : "");
   $("#reset").hidden=!active;
 }
 function resetFilters(){
@@ -1920,7 +1891,7 @@ function showProject(p){
   $("#detail").innerHTML = `
     ${cover(p,"m"+p.i)}
     <div class="modal-inner" style="--a:${a}">
-      ${p.ex?`<p class="ex-note" role="note"><span aria-hidden="true">💡</span><span><b>Projet exemple (fictif).</b> Ce sujet illustre le type de projet possible en ${p.pk.map(k=>esc(PARCOURS[k].label)).join(" et ")||"ITS"}, en attendant les vrais projets de la promo. <a href="#ajouter">Ajoute ton projet</a> pour qu'il prenne sa place.</span></p>`:""}
+      ${p.ex?`<p class="ex-note" role="note"><span><b>Projet exemple (fictif).</b> Ce sujet illustre le type de projet possible en ${p.pk.map(k=>esc(PARCOURS[k].label)).join(" et ")||"ITS"}, en attendant les vrais projets de la promo. <a href="#ajouter">Ajoute ton projet</a> pour qu'il prenne sa place.</span></p>`:""}
       <div class="meta">${p.pk.map(plBadge).join("")}${p.domaine?`<span class="dot"></span>${esc(p.domaine)}`:""}${p.domaine&&p.annee?`<span aria-hidden="true">·</span>`:""}${p.annee?`Promo ${esc(p.annee)}`:""}${p.ex?`<span aria-hidden="true">·</span>Sujet exemple`:""}</div>
       <h2 id="detail-title">${esc(p.nom)}</h2>
       ${p.resume?`<p class="lead">${esc(p.resume)}</p>`:""}
@@ -1929,10 +1900,10 @@ function showProject(p){
       ${p.technos?`<div class="block"><h4>Technologies</h4><div class="tags">${splitList(p.technos).map(t=>`<span class="tag">${esc(clip(t,40))}</span>`).join("")}</div></div>`:""}
       ${p.equipe?`<div class="block"><h4>L'équipe</h4><div class="team">${splitList(p.equipe).map(n=>`<span class="person"><span class="avatar" style="background:${colorsFor(n)[0]}">${esc(initials(n))}</span>${esc(clip(n,50))}</span>`).join("")}</div></div>`:""}
       <div class="actions">
-        ${p.lien?`<a class="btn btn-primary" href="${esc(p.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(p.lien)}">${esc(linkLabel(p.lien))} <small style="opacity:.75;font-weight:600">· ${esc(hostOf(p.lien))}</small> <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>`:""}
+        ${p.lien?`<a class="btn btn-primary" href="${esc(p.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(p.lien)}">${esc(linkLabel(p.lien))} <small style="opacity:.75;font-weight:600">${esc(hostOf(p.lien))}</small> <span aria-hidden="true">↗</span><span class="sr-only"> (nouvel onglet)</span></a>`:""}
         <button type="button" class="btn btn-ghost" data-share>Partager</button>
       </div>
-      ${(prev||next)?`<nav class="pager" aria-label="Autres projets">${prev?`<a class="prev" href="#/${prev.slug}" data-replace><small>← Précédent</small><span>${esc(prev.nom)}</span></a>`:""}${next?`<a class="next" href="#/${next.slug}" data-replace><small>Suivant →</small><span>${esc(next.nom)}</span></a>`:""}</nav>`:""}
+      ${(prev||next)?`<nav class="pager" aria-label="Autres projets">${prev?`<a class="prev" href="#/${prev.slug}" data-replace><small>Précédent</small><span>${esc(prev.nom)}</span></a>`:""}${next?`<a class="next" href="#/${next.slug}" data-replace><small>Suivant</small><span>${esc(next.nom)}</span></a>`:""}</nav>`:""}
       ${contact?`<a class="report" href="${esc(contact)}">Signaler un problème sur ce projet</a>`:""}
     </div>`;
   document.title=p.nom+" – Projets ITS";
@@ -1981,14 +1952,14 @@ function renderContacts(){
       ? `<div class="who"><span class="avatar" style="background:${colorsFor(nom)[0]}">${esc(initials(nom))}</span><div><b>${esc(nom)}</b><span>${esc(role||"Contact de la promo")}</span></div></div>`
       : "";
     const btns = (email ? `<a class="btn btn-primary btn-sm" href="mailto:${esc(email)}">Écrire un e-mail</a>` : (promo ? `<a class="btn btn-primary btn-sm" href="${esc(promo)}">Écrire à la promo</a>` : ""))
-      + (liOk ? `<a class="btn btn-ghost btn-sm" href="${esc(li)}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>` : "");
+      + (liOk ? `<a class="btn btn-ghost btn-sm" href="${esc(li)}" target="_blank" rel="noopener noreferrer">LinkedIn</a>` : "");
     return `<article class="ccard" style="--o:${[.45,.7,1][i]}">
       <span class="num">${y.n}<sup>${y.sup}</sup></span>
-      <h3>année<small>${y.k} · ${esc(y.sub)}</small></h3>
+      <h3>année<small>${y.k}, ${esc(y.sub)}</small></h3>
       <p>${esc(y.topics)}</p>
       ${who}
       <div class="row">${btns}</div>
-      ${!nom && join ? `<a class="join" href="${esc(join)}">Deviens le contact de ta promo →</a>` : ""}
+      ${!nom && join ? `<a class="join" href="${esc(join)}">Deviens le contact de ta promo</a>` : ""}
     </article>`;
   }).join("");
 }
@@ -2110,12 +2081,12 @@ const ENT_TYPES=[["s1","Stage 1re année",/1re|1ere|premiere|decouverte/],["s2",
 let ENTS=[], entFilter="";
 const PISTES=(readJSON("pistes")||[]).map(e=>{ const o={}; for(const k in ENT_LIM) o[k]=clip(e[k]||"",ENT_LIM[k]); o.lien=safeUrl(e.lien); o.mail=validEmail(e.mail)?String(e.mail).trim():""; o.tk=(Array.isArray(e.stages)?e.stages:[]).filter(x=>/^(s1|s2|s3|alt)$/.test(x)); o.piste=true; return o; }).filter(e=>e.nom);
 const allStructures=()=>{ const seen=new Set(PISTES.map(e=>norm(e.nom))); return [...PISTES,...ENTS.filter(e=>!seen.has(norm(e.nom)))]; };
-const contactOf=e=>e.mail?`<a href="mailto:${esc(e.mail)}">${esc(e.personne||e.mail)}</a>`:(esc(e.personne||e.contact)||(e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">Page candidature ↗</a>`:"–"));
+const contactOf=e=>e.mail?`<a href="mailto:${esc(e.mail)}">${esc(e.personne||e.mail)}</a>`:(esc(e.personne||e.contact)||(e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">Page candidature</a>`:"–"));
 const reportLink=what=>`<p class="report-line"><a href="#" data-contact="${esc("Signalement : "+what)}">⚑ Signaler une erreur dans ce tableau</a> <span>(contact faux, structure fermée, contenu inapproprié…)</span></p>`;
-const STAGE_TITLES={s1:"Lieux de stage de 1re année · monde de la santé",s2:"Entreprises et laboratoires à l'étranger · stage de 2e année",s3:"Entreprises et laboratoires · stage de fin d'études"};
+const STAGE_TITLES={s1:"Lieux de stage de 1re année, monde de la santé",s2:"Entreprises et laboratoires à l'étranger, stage de 2e année",s3:"Entreprises et laboratoires, stage de fin d'études"};
 function entTable(list,title,withType,open){
   const cols=["Structure",...(withType?["Accueil"]:[]),"Ville / pays","Contact","Commentaire"];
-  const rows=list.length ? list.map(e=>`<tr><td><b>${e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(hostOf(e.lien))}">${esc(e.nom)} ↗</a>`:esc(e.nom)}</b>${e.secteur?`<span class="muted">${esc(e.secteur)}</span>`:""}${e.piste?`<span class="piste">Piste</span>`:""}</td>${withType?`<td>${e.tk.map(k=>`<span class="tag">${esc(ENT_TYPES.find(t=>t[0]===k)[1])}</span>`).join(" ")}</td>`:""}<td>${esc(e.ville)}</td><td>${contactOf(e)}</td><td>${esc(e.note)}</td></tr>`).join("")
+  const rows=list.length ? list.map(e=>`<tr><td><b>${e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(hostOf(e.lien))}">${esc(e.nom)}</a>`:esc(e.nom)}</b>${e.secteur?`<span class="muted">${esc(e.secteur)}</span>`:""}${e.piste?`<span class="piste">Piste</span>`:""}</td>${withType?`<td>${e.tk.map(k=>`<span class="tag">${esc(ENT_TYPES.find(t=>t[0]===k)[1])}</span>`).join(" ")}</td>`:""}<td>${esc(e.ville)}</td><td>${contactOf(e)}</td><td>${esc(e.note)}</td></tr>`).join("")
     : `<tr><td colspan="${cols.length}" class="tbl-empty">Aucune structure pour l'instant. Tu en connais une ? Partage-la avec le bouton « Partager mon stage » : elle aidera toute la promo.</td></tr>`;
   return `<div class="tbl-wrap"><table class="tbl ent-tbl"><caption>${esc(title)}${list.length?` <span>${list.length}</span>`:""}</caption><thead><tr>${cols.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
@@ -2128,9 +2099,9 @@ function table2A(open){
   const priv=safeUrl(CONFIG.CONTACTS_STAGE_2A_URL), privOk=priv&&hostOf(priv)==="docs.google.com";
   const lock=privOk?`<a href="${esc(priv)}" target="_blank" rel="noopener noreferrer" class="lock-link">Voir le contact 🔒</a>`:`<a href="#contacts">Via la promo</a>`;
   const rows=[
-    ...known.map(e=>`<tr><td><b>${e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(hostOf(e.lien))}">${esc(e.nom)} ↗</a>`:esc(e.nom)}</b>${e.nb>1?`<span class="muted">${e.nb} étudiants ITS</span>`:""}</td><td>${esc(e.pays)}</td><td>${esc(e.depuis)||"–"}</td><td>${esc(e.remuneration)||"–"}</td><td>${esc(e.teletravail)||"–"}</td><td>${esc(e.sujet)||"–"}</td><td>${e.mail?`<a href="mailto:${esc(e.mail)}">${esc(e.mail)}</a>`:(e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">Site officiel ↗</a>`:lock)}</td></tr>`),
-    ...added.map(e=>`<tr><td><b>${e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(hostOf(e.lien))}">${esc(e.nom)} ↗</a>`:esc(e.nom)}</b>${e.secteur?`<span class="muted">${esc(e.secteur)}</span>`:""}${e.piste?`<span class="piste">Piste</span>`:""}</td><td>${esc(e.ville)}</td><td>–</td><td>–</td><td>–</td><td>${esc(e.note)||"–"}</td><td>${contactOf(e)}</td></tr>`)];
-  const note=privOk?`<p class="lock-note">🔒 <b>Les e-mails des structures et des anciens</b> sont dans un tableau réservé aux étudiants ITS : <a href="${esc(priv)}" target="_blank" rel="noopener noreferrer">ouvrir le tableau des contacts ↗</a>. Pas encore accès ? <a href="#contacts">Demande-le à la promo</a>.</p>`:"";
+    ...known.map(e=>`<tr><td><b>${e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(hostOf(e.lien))}">${esc(e.nom)}</a>`:esc(e.nom)}</b>${e.nb>1?`<span class="muted">${e.nb} étudiants ITS</span>`:""}</td><td>${esc(e.pays)}</td><td>${esc(e.depuis)||"–"}</td><td>${esc(e.remuneration)||"–"}</td><td>${esc(e.teletravail)||"–"}</td><td>${esc(e.sujet)||"–"}</td><td>${e.mail?`<a href="mailto:${esc(e.mail)}">${esc(e.mail)}</a>`:(e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">Site officiel</a>`:lock)}</td></tr>`),
+    ...added.map(e=>`<tr><td><b>${e.lien?`<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer nofollow ugc" title="${esc(hostOf(e.lien))}">${esc(e.nom)}</a>`:esc(e.nom)}</b>${e.secteur?`<span class="muted">${esc(e.secteur)}</span>`:""}${e.piste?`<span class="piste">Piste</span>`:""}</td><td>${esc(e.ville)}</td><td>–</td><td>–</td><td>–</td><td>${esc(e.note)||"–"}</td><td>${contactOf(e)}</td></tr>`)];
+  const note=privOk?`<p class="lock-note">🔒 <b>Les e-mails des structures et des anciens</b> sont dans un tableau réservé aux étudiants ITS : <a href="${esc(priv)}" target="_blank" rel="noopener noreferrer">ouvrir le tableau des contacts</a>. Pas encore accès ? <a href="#contacts">Demande-le à la promo</a>.</p>`:"";
   return note+`<div class="tbl-wrap"><table class="tbl ent-tbl"><caption>${esc(STAGE_TITLES.s2)} <span>${rows.length}</span></caption><thead><tr><th>Structure</th><th>Pays (ville)</th><th>Depuis</th><th>Rémunération</th><th>Télétravail</th><th>Sujet / commentaire</th><th>Contact</th></tr></thead><tbody>${rows.join("")||`<tr><td colspan="7" class="tbl-empty">Aucune structure pour l'instant.</td></tr>`}</tbody></table></div>`;
 }
 function renderStageTables(){
