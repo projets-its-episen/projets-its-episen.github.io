@@ -10,7 +10,7 @@
   l'empreinte doit être recalculée, sinon le site ne s'affichera plus.
   Modifier le texte, CONFIG ou SEED ne change PAS l'empreinte.
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-tB7FefpCPvnzq3urKasq/LTCXDMW4pEA2e5X0LbjGog='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://raw.githubusercontent.com https://i.ytimg.com; connect-src https://docs.google.com https://*.googleusercontent.com; frame-src https://docs.google.com https://accounts.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-K91RYAfVBZm1kUKsPWnRWtakisKZMJvOqEbdlxpWzxs='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com https://raw.githubusercontent.com https://i.ytimg.com; connect-src https://docs.google.com https://*.googleusercontent.com; frame-src https://docs.google.com https://accounts.google.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Projets ITS, EPISEN</title>
 <meta name="description" content="Les projets MESPI et PoC des élèves-ingénieurs de la spécialité ITS (Ingénierie et Technologies pour la Santé) de l'EPISEN : parcours IA&D-S (Intelligence Artificielle et Données de Santé) et Cyber-S (Cybersécurité en Santé).">
@@ -950,6 +950,15 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 .topic-read{color:var(--muted);font-size:14px!important}
 .topic a,.speech a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
 .tbl td a{color:var(--brand)}
+.faq{max-width:820px;margin-top:10px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:16.5px}
+.faq details p{margin-top:8px;font-size:15.5px;line-height:1.65}
+.faq a,.gloss a,.fineprint a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.gloss{max-width:820px;display:grid;grid-template-columns:200px 1fr;gap:12px 24px;margin-top:20px}
+.gloss dt{font-weight:800}
+.gloss dd{margin:0;font-size:15.5px}
+@media(max-width:600px){.gloss{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:12px}}
 /* sobriété */
 :root{--serif:var(--sans)}
 .section-title em,.sub-title em,.passport h3 em,.accent{font:inherit;font-style:normal;color:inherit;background:none;-webkit-background-clip:initial;background-clip:initial}
@@ -990,7 +999,7 @@ a.stage:hover{transform:none}
       <a href="#specialite">La spécialité</a>
       <a href="#infos-stages" data-view="infos-stages">Stages</a>
       <a href="#apres" data-view="apres">Après l'école</a>
-      <a href="#contribuer">Contribuer</a>
+      <a href="#ressources" data-view="ressources">Ressources</a>
       <a href="#projets">Projets</a>
       <a href="#contacts" data-view="contacts">Contacts</a>
     </nav>
@@ -1314,7 +1323,7 @@ a.stage:hover{transform:none}
       <h3>Préparer son départ</h3>
       <p>Commence ta recherche dès la rentrée : parle aux ITS3 et aux diplômés, récupère leurs contacts et sollicite le BDE. Destinations fréquentes : Vietnam, Thaïlande, Malaisie, Canada, mais aussi Corée du Sud, Espagne, Portugal, Italie, Allemagne, Suède, Brésil… Avant de partir : assurance avec rapatriement, inscription sur <a href="https://pastel.diplomatie.gouv.fr/fildariane/dyn/public/login.html" target="_blank" rel="noopener noreferrer">Ariane</a>, formulaires de mobilité sur MoveOn (UPEC) et, en Europe, carte européenne d'assurance maladie.</p>
       <h3>Bon à savoir</h3>
-      <p>Le <strong>TOEIC (785 minimum)</strong> est obligatoire pour le diplôme : l'école finance une session au semestre 4. Tu peux aussi remplacer le stage par <a href="#semestre-etranger">un semestre dans une université partenaire ↓</a>.</p>
+      <p>Le <strong>TOEIC (785 minimum)</strong> est obligatoire pour le diplôme : l'école finance une session au semestre 4. Tu peux aussi remplacer le stage par <a href="#semestre-etranger">un semestre dans une université partenaire</a>.</p>
       <h3>Financer ton séjour : l'aide AMI</h3>
       <p>L'UPEC verse une <strong>aide à la mobilité internationale (AMI)</strong> pour les <strong>stages obligatoires à l'étranger</strong> comme pour les <strong>semestres d'études</strong>, dès 2 mois de séjour : de l'ordre de <strong>350 à 400 € par mois</strong> (en Europe, l'aide Erasmus+ va de 270 à 520 € par mois selon le pays). Environ 70 % sont versés au départ et le reste au retour. L'aide n'est pas automatique : elle dépend du budget et d'un classement.</p>
       <p><strong>Comment faire :</strong> une fois ton projet validé par l'école, remplis d'abord ta <strong>déclaration de mobilité</strong> sur le portail MoveOn de l'UPEC, puis le formulaire de demande d'aide pendant la période de candidature (avec ta convention de stage et ton attestation de responsabilité civile à l'étranger). Les appels ont lieu plusieurs fois par an selon la date de départ : surveille-les dès la rentrée. <a href="https://www.u-pec.fr/fr/etudiant-e/actualites/aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Aide à la mobilité internationale (UPEC)</a>, <a href="https://www.u-pec.fr/fr/etudiant-e/partir-a-l-etranger/aides-financieres/suis-je-eligible-a-une-aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Suis-je éligible ?</a>, <a href="https://www.u-pec.fr/fr/etudiant-e/partir-a-l-etranger/aides-financieres/quand-faire-ma-demande-en-ligne-d-aide-a-la-mobilite-internationale" target="_blank" rel="noopener noreferrer">Quand faire ma demande ?</a></p>
@@ -1566,6 +1575,150 @@ a.stage:hover{transform:none}
   </div>
 </section>
 
+<section class="section view" id="view-ressources" aria-labelledby="view-ressources-t">
+  <div class="wrap">
+    <a href="#" class="back">Retour à l'accueil</a>
+    <h1 class="section-title view-title" id="view-ressources-t" tabindex="-1">Ressources</h1>
+    <p class="lead-xl">Tout ce qui peut t'aider pendant et après la formation, au même endroit.</p>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Page</th><th>Ce que tu y trouves</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#faq"><b>Questions fréquentes</b></a></td><td>Les réponses aux questions qu'on se pose le plus souvent sur ITS : admission, coût, stages, anglais, projets.</td></tr>
+        <tr><td><a href="#apprendre"><b>Se former seul</b></a></td><td>Des cours et des plateformes gratuites pour progresser en IA, en cybersécurité et en santé numérique.</td></tr>
+        <tr><td><a href="#glossaire"><b>Glossaire</b></a></td><td>Les sigles et les mots de la santé numérique, expliqués simplement.</td></tr>
+        <tr><td><a href="#liens-utiles"><b>Liens utiles</b></a></td><td>Les sites officiels pour financer ton stage, trouver un emploi et préparer la suite.</td></tr>
+        <tr><td><a href="#apres"><b>Après le diplôme</b></a></td><td>Les voies possibles à la sortie de l'école.</td></tr>
+        <tr><td><a href="#infos-stages"><b>Stages</b></a></td><td>Démarches, documents et calendrier des trois stages.</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</section>
+
+<section class="section view" id="view-faq" aria-labelledby="view-faq-t">
+  <div class="wrap">
+    <a href="#ressources" class="back">Retour aux ressources</a>
+    <h1 class="section-title view-title" id="view-faq-t" tabindex="-1">Questions fréquentes</h1>
+    <p class="lead-xl">Les réponses courtes aux questions qu'on nous pose souvent. Pour le détail, suis les liens.</p>
+
+    <h2 class="sub-title">Entrer en ITS</h2>
+    <div class="faq">
+      <details><summary>Comment entre-t-on en ITS ?</summary><p>Par le concours CCINP après une classe préparatoire, sur dossier après un BUT, un BTS, une licence ou un master 1, ou par le concours Pass'Ingénieur après certaines licences. Les détails sont sur la <a href="#candidats">page Futurs candidats</a>.</p></details>
+      <details><summary>Combien coûte la formation ?</summary><p>L'EPISEN est une école publique. Les frais sont d'environ 630 € par an sous statut étudiant en 2026-2027, et la formation est gratuite pour les boursiers.</p></details>
+      <details><summary>Peut-on faire ITS en alternance ?</summary><p>Oui. La formation existe en apprentissage, avec le CFA numiA. L'apprenti est salarié de l'entreprise et n'a pas de frais de formation à payer. Voir la <a href="#entreprises">page Entreprises</a>.</p></details>
+    </div>
+
+    <h2 class="sub-title">Pendant la formation</h2>
+    <div class="faq">
+      <details><summary>Quand choisit-on son parcours ?</summary><p>Le choix entre IA&amp;D-S et Cyber-S se fait pour la 2e année. Tu peux comparer les deux sur la <a href="#specialite">présentation de la spécialité</a> et poser tes questions aux étudiants de 2e année.</p></details>
+      <details><summary>Que sont les MESPI et les PoC ?</summary><p>Ce sont les projets menés pendant la formation, dès la 1re année. Les projets des promotions précédentes et des sujets exemples sont dans la <a href="#projets">liste des projets</a>.</p></details>
+      <details><summary>Quel niveau d'anglais faut-il ?</summary><p>Le TOEIC avec au moins 785 points est obligatoire pour obtenir le diplôme. L'école finance une session au semestre 4.</p></details>
+    </div>
+
+    <h2 class="sub-title">Les stages</h2>
+    <div class="faq">
+      <details><summary>Combien de stages fait-on ?</summary><p>Un par an. En 1re année, au moins 4 semaines dans le monde de la santé. En 2e année, au moins 16 semaines à l'étranger. En 3e année, 26 semaines de stage de fin d'études. Tout est sur la <a href="#infos-stages">page Stages</a>.</p></details>
+      <details><summary>Le stage de 2e année doit-il être à l'étranger ?</summary><p>Oui, de préférence dans un pays non francophone. On peut aussi le remplacer par un semestre dans une université partenaire. Voir la <a href="#stage-2a">page du stage à l'étranger</a>.</p></details>
+      <details><summary>Comment financer son séjour à l'étranger ?</summary><p>L'UPEC verse une aide à la mobilité internationale, de l'ordre de 350 à 400 € par mois. En Europe, l'aide Erasmus+ est une autre possibilité. Les liens sont sur la <a href="#liens-utiles">page Liens utiles</a>.</p></details>
+      <details><summary>Où trouver un lieu de stage ?</summary><p>Chaque page de stage donne une liste de structures qui ont déjà accueilli des étudiants ITS, remplie par les étudiants eux-mêmes. Tu peux aussi demander aux autres promotions sur la <a href="#contacts">page Contacts</a>.</p></details>
+    </div>
+
+    <h2 class="sub-title">Le site</h2>
+    <div class="faq">
+      <details><summary>Comment ajouter mon projet ?</summary><p>Clique sur <a href="#ajouter">Ajouter mon projet</a> et remplis le formulaire. Tu peux joindre une image en PNG ou en JPG. Le projet apparaît après quelques minutes.</p></details>
+      <details><summary>Le site est-il officiel ?</summary><p>Non. C'est une initiative étudiante. Pour les informations de référence, consulte le <a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">site de l'EPISEN</a>.</p></details>
+      <details><summary>J'ai vu une erreur, que faire ?</summary><p>Utilise le lien <a href="#" data-contact="Signalement d'un contenu">Signaler un contenu</a>. L'équipe du site corrige dès que possible.</p></details>
+    </div>
+    <p class="fineprint">Réponses tirées des pages de ce site, elles-mêmes faites d'après les documents de l'école. En cas de doute, les communications officielles font référence.</p>
+  </div>
+</section>
+
+<section class="section view" id="view-apprendre" aria-labelledby="view-apprendre-t">
+  <div class="wrap">
+    <a href="#ressources" class="back">Retour aux ressources</a>
+    <h1 class="section-title view-title" id="view-apprendre-t" tabindex="-1">Se former seul</h1>
+    <p class="lead-xl">Des ressources gratuites pour aller plus loin que les cours, préparer un projet ou un stage.</p>
+
+    <h2 class="sub-title">Les bases pour tous</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Ressource</th><th>Pour apprendre</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://docs.python.org/fr/3/tutorial/" target="_blank" rel="noopener noreferrer">Tutoriel officiel de Python</a></td><td>Le langage le plus utilisé en IA et en analyse de données, en français.</td></tr>
+        <tr><td><a href="https://git-scm.com/book/fr/v2" target="_blank" rel="noopener noreferrer">Le livre Pro Git</a></td><td>Git, pour travailler à plusieurs sur un projet et garder l'historique du code, en français.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Parcours IA&amp;D-S</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Ressource</th><th>Pour apprendre</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://www.kaggle.com/learn" target="_blank" rel="noopener noreferrer">Kaggle Learn</a></td><td>Des cours courts et pratiques sur l'analyse de données et l'apprentissage machine.</td></tr>
+        <tr><td><a href="https://scikit-learn.org" target="_blank" rel="noopener noreferrer">scikit-learn</a></td><td>La bibliothèque de référence pour l'apprentissage machine classique, avec beaucoup d'exemples.</td></tr>
+        <tr><td><a href="https://pytorch.org/tutorials/" target="_blank" rel="noopener noreferrer">Tutoriels PyTorch</a></td><td>L'apprentissage profond, des réseaux simples jusqu'aux images et au texte.</td></tr>
+        <tr><td><a href="https://physionet.org" target="_blank" rel="noopener noreferrer">PhysioNet</a></td><td>Des données médicales publiques, comme des signaux ECG, pour s'entraîner sur des cas réels.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Parcours Cyber-S</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Ressource</th><th>Pour apprendre</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://www.root-me.org" target="_blank" rel="noopener noreferrer">Root-Me</a></td><td>Des centaines de défis de sécurité gratuits, du débutant au confirmé, gérés par une association française.</td></tr>
+        <tr><td><a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener noreferrer">OWASP Top 10</a></td><td>Les failles les plus courantes des applications web, et comment s'en protéger.</td></tr>
+        <tr><td><a href="https://cyber.gouv.fr" target="_blank" rel="noopener noreferrer">ANSSI</a></td><td>L'agence nationale de la cybersécurité. Elle publie des guides de bonnes pratiques.</td></tr>
+        <tr><td><a href="https://esante.gouv.fr/produits-services/cert-sante" target="_blank" rel="noopener noreferrer">CERT Santé</a></td><td>Les menaces qui visent les établissements de santé et les bons réflexes.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Santé numérique</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Ressource</th><th>Pour apprendre</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://hl7.org/fhir/" target="_blank" rel="noopener noreferrer">La norme HL7 FHIR</a></td><td>Le standard qui permet aux logiciels de santé d'échanger des données.</td></tr>
+        <tr><td><a href="https://www.cnil.fr/fr/thematiques/sante" target="_blank" rel="noopener noreferrer">La CNIL, rubrique santé</a></td><td>Les règles pour protéger les données de santé, qui sont des données sensibles.</td></tr>
+        <tr><td><a href="https://esante.gouv.fr/produits-services/hds" target="_blank" rel="noopener noreferrer">La certification HDS</a></td><td>Les règles pour héberger des données de santé en France.</td></tr>
+        <tr><td><a href="https://esante.gouv.fr/videos" target="_blank" rel="noopener noreferrer">Vidéos de l'Agence du Numérique en Santé</a></td><td>Des conférences et des formations en replay, dont les rencontres NLP Santé.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="see">Un sigle que tu ne connais pas ? <a href="#glossaire">Voir le glossaire</a></p>
+    <p class="fineprint">Ressources gratuites ou en grande partie gratuites. Une ressource à ajouter ? <a href="#" data-contact="Proposition de ressource">Propose-la</a>.</p>
+  </div>
+</section>
+
+<section class="section view" id="view-glossaire" aria-labelledby="view-glossaire-t">
+  <div class="wrap">
+    <a href="#ressources" class="back">Retour aux ressources</a>
+    <h1 class="section-title view-title" id="view-glossaire-t" tabindex="-1">Glossaire</h1>
+    <p class="lead-xl">Les mots et les sigles qu'on croise en ITS et dans la santé numérique.</p>
+    <dl class="gloss">
+      <dt>ANS</dt><dd>Agence du Numérique en Santé. L'agence publique qui organise le numérique en santé en France.</dd>
+      <dt>ANSSI</dt><dd>Agence nationale de la sécurité des systèmes d'information. Elle protège les systèmes numériques de l'État et des organisations importantes.</dd>
+      <dt>Apprentissage machine</dt><dd>Branche de l'IA où un programme apprend à partir d'exemples au lieu de suivre des règles écrites à la main.</dd>
+      <dt>CERT Santé</dt><dd>La cellule de l'ANS qui aide les établissements de santé à réagir aux incidents de cybersécurité.</dd>
+      <dt>CFA</dt><dd>Centre de formation d'apprentis. Il gère le contrat des étudiants en alternance. Pour ITS, c'est le CFA numiA.</dd>
+      <dt>CIFRE</dt><dd>Convention qui permet de faire une thèse en étant salarié d'une entreprise, avec un laboratoire.</dd>
+      <dt>CNIL</dt><dd>Commission nationale de l'informatique et des libertés. Elle veille au respect de la protection des données personnelles.</dd>
+      <dt>Dispositif médical</dt><dd>Appareil ou logiciel utilisé dans un but médical. Pour être vendu en Europe, il doit porter le marquage CE.</dd>
+      <dt>DPI</dt><dd>Dossier patient informatisé. Le dossier médical du patient dans le logiciel de l'hôpital.</dd>
+      <dt>ECG, EEG, EMG</dt><dd>Enregistrements de l'activité électrique du cœur, du cerveau et des muscles.</dd>
+      <dt>EPREL</dt><dd>L'espace en ligne de l'école, où se trouvent les cours et les documents de la filière.</dd>
+      <dt>FHIR</dt><dd>Norme récente de l'organisation HL7 pour échanger des données de santé entre logiciels.</dd>
+      <dt>FISE, FISA</dt><dd>Formation initiale sous statut étudiant, et formation initiale sous statut d'apprenti, c'est-à-dire en alternance.</dd>
+      <dt>HDS</dt><dd>Hébergeur de données de santé. Certification obligatoire pour héberger des données de santé en France.</dd>
+      <dt>IA&amp;D-S</dt><dd>Intelligence Artificielle et Données de Santé. L'un des deux parcours d'ITS.</dd>
+      <dt>Cyber-S</dt><dd>Cybersécurité en Santé. L'autre parcours d'ITS.</dd>
+      <dt>Interopérabilité</dt><dd>La capacité de logiciels différents à échanger des informations et à les comprendre.</dd>
+      <dt>Mon espace santé</dt><dd>Le service public en ligne où chaque assuré peut retrouver ses documents de santé.</dd>
+      <dt>PoC</dt><dd>Preuve de concept. Un premier prototype qui montre qu'une idée peut fonctionner.</dd>
+      <dt>Rançongiciel</dt><dd>Logiciel malveillant qui bloque les fichiers d'une organisation et réclame une rançon. Les hôpitaux en sont souvent victimes.</dd>
+      <dt>RGPD</dt><dd>Règlement général sur la protection des données. La loi européenne qui encadre l'usage des données personnelles.</dd>
+      <dt>SOC</dt><dd>Centre des opérations de sécurité. L'équipe qui surveille les systèmes et réagit aux attaques.</dd>
+      <dt>Télémédecine</dt><dd>La pratique de la médecine à distance, par exemple la téléconsultation.</dd>
+      <dt>TOEIC</dt><dd>Test d'anglais. Un score d'au moins 785 est nécessaire pour le diplôme ITS.</dd>
+    </dl>
+    <p class="fineprint">Un mot manque ? <a href="#" data-contact="Proposition pour le glossaire">Propose-le</a>.</p>
+  </div>
+</section>
+
 <section class="section view" id="contacts-view" aria-labelledby="contacts-title">
   <div class="wrap">
     <a href="#" class="back">Retour à l'accueil</a>
@@ -1606,6 +1759,8 @@ a.stage:hover{transform:none}
         <a href="#infos-stages">Stages</a>
         <a href="#apres">Après l'école</a>
         <a href="#liens-utiles">Liens utiles</a>
+        <a href="#ressources">Ressources</a>
+        <a href="#faq">FAQ</a>
         <a href="#contacts">Contacts</a>
         <a href="#ajouter">Ajouter mon projet</a>
         <a href="#" data-contact="Signalement d'un contenu">Signaler un contenu</a>
@@ -2093,6 +2248,10 @@ const VIEWS = {
   "stage-3a":     {id:"view-stage3a",     title:"Stage de fin d'études"},
   "apres":        {id:"view-apres",       title:"Après l'école"},
   "liens-utiles": {id:"view-liens",       title:"Liens utiles"},
+  "ressources":   {id:"view-ressources",  title:"Ressources"},
+  "faq":          {id:"view-faq",         title:"Questions fréquentes"},
+  "apprendre":    {id:"view-apprendre",   title:"Se former seul"},
+  "glossaire":    {id:"view-glossaire",   title:"Glossaire"},
 };
 function applyView(){
   let h=""; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(e){}
