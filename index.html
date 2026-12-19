@@ -940,6 +940,16 @@ a.aud:hover .ic,a.stage:hover .ic{transform:rotate(-8deg) scale(1.08)}
 }
 @media print{.js .reveal{opacity:1!important;transform:none!important}.top,.toolbar,.add-card,.contrib,.ecg,.hero-cta{display:none!important}body{background:#fff;color:#000}.card{break-inside:avoid;box-shadow:none}}
 
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:20px}
+.topic{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.topic h3{font-size:18px;margin-bottom:4px}
+.topic-p{display:block;font-size:13px;font-weight:700;color:var(--brand);margin-bottom:10px}
+.topic p{font-size:15px;margin-bottom:8px}
+.topic ul{padding-left:20px;margin:6px 0 10px;font-size:15px}
+.topic li{margin-bottom:4px}
+.topic-read{color:var(--muted);font-size:14px!important}
+.topic a,.speech a{color:var(--brand);text-decoration:underline;text-underline-offset:3px}
+.tbl td a{color:var(--brand)}
 /* sobriété */
 :root{--serif:var(--sans)}
 .section-title em,.sub-title em,.passport h3 em,.accent{font:inherit;font-style:normal;color:inherit;background:none;-webkit-background-clip:initial;background-clip:initial}
@@ -1381,18 +1391,93 @@ a.stage:hover{transform:none}
   <div class="wrap">
     <a href="#" class="back">Retour à l'accueil</a>
     <h1 class="section-title view-title" id="view-apres-t" tabindex="-1">Après le diplôme</h1>
+    <p class="lead-xl">Le diplôme d'ingénieur ITS ouvre beaucoup de portes. Cette page présente les principales voies et ce que tu peux préparer dès maintenant.</p>
+
+    <h2 class="sub-title">Les voies possibles</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Voie</th><th>En bref</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#apres-entreprise"><b>Travailler en entreprise</b></a></td><td>Éditeurs de logiciels de santé, dispositifs médicaux, industrie pharmaceutique, cybersécurité, conseil.</td></tr>
+        <tr><td><a href="#apres-public"><b>Travailler à l'hôpital ou dans le public</b></a></td><td>Services informatiques des hôpitaux, agences de santé, laboratoires publics.</td></tr>
+        <tr><td><a href="#apres-etranger"><b>Partir à l'étranger</b></a></td><td>Volontariat international ou premier emploi hors de France.</td></tr>
+        <tr><td><a href="#apres-creer"><b>Créer son entreprise</b></a></td><td>Lancer une start-up en e-santé, avec un accompagnement dès les études.</td></tr>
+        <tr><td><a href="#apres-recherche"><b>Faire de la recherche</b></a></td><td>Ingénieur de recherche, doctorat, puis carrière dans la recherche ou en entreprise.</td></tr>
+        <tr><td><a href="#apres-etudes"><b>Continuer ses études</b></a></td><td>Mastère spécialisé ou master pour se spécialiser.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title" id="apres-entreprise">Travailler en entreprise</h2>
     <div class="speech">
-      <p class="lead-xl">Le diplôme d'ingénieur ITS ouvre plusieurs voies. On peut travailler tout de suite, faire de la recherche avec un doctorat, ou compléter sa formation.</p>
-      <h3>Travailler</h3>
-      <p>Le double profil numérique et santé intéresse beaucoup de structures. On pense aux hôpitaux et à leurs services informatiques, aux éditeurs de logiciels de santé, aux entreprises de dispositifs médicaux, aux start-up de la e-santé et aux sociétés de cybersécurité. Côté IA&amp;D-S, on vise plutôt les métiers de la donnée et de l'IA en santé. Côté Cyber-S, la sécurité des systèmes et des données de santé.</p>
-      <p>Le stage de fin d'études est souvent la porte d'entrée. Les structures qui ont déjà accueilli des ITS sont sur la <a href="#stage-3a">page du stage de fin d'études</a>.</p>
-      <h3>Faire un doctorat</h3>
+      <p>C'est la voie la plus courante. Le profil ITS intéresse les entreprises qui ont besoin à la fois de compétences en informatique et d'une bonne connaissance du monde de la santé.</p>
+    </div>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Secteur</th><th>Exemples de missions</th></tr></thead>
+      <tbody>
+        <tr><td><b>Éditeurs de logiciels de santé</b></td><td>Dossier patient informatisé, logiciels pour les médecins et les pharmacies, téléconsultation.</td></tr>
+        <tr><td><b>Dispositifs médicaux</b></td><td>Développer le logiciel d'un appareil connecté, traiter ses signaux, préparer son marquage CE.</td></tr>
+        <tr><td><b>Imagerie médicale</b></td><td>Outils d'aide au diagnostic sur radios, scanners et IRM.</td></tr>
+        <tr><td><b>Industrie pharmaceutique</b></td><td>Analyse des données des essais cliniques, suivi des médicaments.</td></tr>
+        <tr><td><b>Cybersécurité</b></td><td>Protéger les systèmes d'information des hôpitaux et les hébergeurs de données de santé.</td></tr>
+        <tr><td><b>Conseil et services numériques</b></td><td>Accompagner les établissements de santé dans leurs projets informatiques.</td></tr>
+        <tr><td><b>Assurance et mutuelles</b></td><td>Analyse de données de santé, prévention, lutte contre la fraude.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3 class="sub-title" style="font-size:20px">Quelques métiers</h3>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Métier</th><th>Parcours le plus proche</th><th>Ce que tu fais</th></tr></thead>
+      <tbody>
+        <tr><td><b>Data scientist en santé</b></td><td>IA&amp;D-S</td><td>Tu analyses des données médicales et tu construis des modèles de prédiction.</td></tr>
+        <tr><td><b>Ingénieur en intelligence artificielle</b></td><td>IA&amp;D-S</td><td>Tu entraînes et tu mets en production des modèles sur des images, des signaux ou du texte médical.</td></tr>
+        <tr><td><b>Ingénieur traitement du signal</b></td><td>IA&amp;D-S</td><td>Tu travailles sur les signaux ECG, EEG ou EMG des capteurs et des objets connectés.</td></tr>
+        <tr><td><b>Ingénieur interopérabilité</b></td><td>Les deux</td><td>Tu fais communiquer les logiciels de santé entre eux, avec des normes comme HL7 FHIR.</td></tr>
+        <tr><td><b>Chef de projet systèmes d'information de santé</b></td><td>Les deux</td><td>Tu pilotes le déploiement d'un logiciel dans un hôpital ou un groupe d'établissements.</td></tr>
+        <tr><td><b>Ingénieur affaires réglementaires</b></td><td>Les deux</td><td>Tu prépares les dossiers qui permettent de mettre un dispositif médical sur le marché.</td></tr>
+        <tr><td><b>Ingénieur cybersécurité</b></td><td>Cyber-S</td><td>Tu sécurises les réseaux, les applications et les données d'un établissement de santé.</td></tr>
+        <tr><td><b>Analyste SOC</b></td><td>Cyber-S</td><td>Tu surveilles les systèmes et tu réagis aux attaques en temps réel.</td></tr>
+        <tr><td><b>Responsable de la sécurité des systèmes d'information</b></td><td>Cyber-S</td><td>Avec de l'expérience, tu définis et tu fais appliquer la politique de sécurité.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title" id="apres-public">Travailler à l'hôpital ou dans le public</h2>
+    <div class="speech">
+      <p>Les hôpitaux recrutent des ingénieurs dans leurs services informatiques et biomédicaux. On peut y entrer en contrat ou par les concours de la fonction publique hospitalière.</p>
+      <p>Les agences publiques de santé travaillent aussi sur le numérique. L'Agence du Numérique en Santé pilote par exemple le <a href="https://esante.gouv.fr/produits-services/cert-sante" target="_blank" rel="noopener noreferrer">CERT Santé</a>, qui aide les établissements face aux cyberattaques.</p>
+      <p>Les laboratoires publics, comme ceux des universités, recrutent des ingénieurs d'études et de recherche, en contrat ou par concours.</p>
+    </div>
+
+    <h2 class="sub-title" id="apres-etranger">Partir à l'étranger</h2>
+    <div class="speech">
+      <p>Le volontariat international en entreprise, ou VIE, permet de partir travailler de 6 à 24 mois pour une entreprise française à l'étranger. Il est ouvert aux 18 à 28 ans et se demande sur le site de <a href="https://mon-vie-via.businessfrance.fr" target="_blank" rel="noopener noreferrer">Business France</a>. Il existe aussi une version en administration, le VIA.</p>
+      <p>Le stage de 2e année à l'étranger est un bon point de départ. Il peut parfois déboucher sur une offre d'emploi.</p>
+    </div>
+
+    <h2 class="sub-title" id="apres-creer">Créer son entreprise</h2>
+    <div class="speech">
+      <p>La santé numérique compte beaucoup de start-up. Si tu as une idée, le <a href="https://www.etudiant.gouv.fr/fr/statut-national-etudiant-entrepreneur-172" target="_blank" rel="noopener noreferrer">statut national d'étudiant-entrepreneur</a> permet de développer ton projet pendant tes études ou juste après, avec l'accompagnement d'un Pépite.</p>
+      <p>Un projet MESPI ou PoC peut servir de premier prototype. Il faut ensuite penser aux règles propres à la santé, comme l'hébergement des données et le statut de dispositif médical.</p>
+    </div>
+
+    <h2 class="sub-title" id="apres-recherche">Faire de la recherche</h2>
+    <div class="speech">
+      <p>Tu peux travailler comme ingénieur dans un laboratoire de recherche, souvent en contrat de un à trois ans. C'est une bonne façon de découvrir la recherche avant de te lancer dans une thèse.</p>
+      <h3>Le doctorat</h3>
       <p>Le doctorat est une formation par la recherche d'environ trois ans. Le diplôme d'ingénieur donne le grade de master, ce qui permet de s'inscrire en thèse. Le doctorant mène un projet de recherche dans un laboratoire, encadré par un directeur de thèse, et rattaché à une école doctorale.</p>
-      <p>Une thèse est en général financée. Il existe deux grandes voies. Le contrat doctoral est proposé par l'école doctorale ou par un projet de recherche. La convention CIFRE associe une entreprise, un laboratoire et le doctorant, qui est salarié de l'entreprise. Elle est gérée par l'<a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT</a>.</p>
-      <h3>Se préparer depuis ITS</h3>
-      <p>Le stage de fin d'études peut se faire en laboratoire de recherche. C'est le meilleur moyen de savoir si la recherche te plaît. Tu peux aussi en parler aux enseignants-chercheurs de l'école et lire des articles scientifiques sur les sujets qui t'intéressent. Les sujets de thèse sont publiés sur <a href="https://theses.fr" target="_blank" rel="noopener noreferrer">theses.fr</a> et sur le site de l'<a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">ABG</a>.</p>
-      <h3>Compléter sa formation</h3>
-      <p>Après un diplôme d'ingénieur, on peut aussi suivre un mastère spécialisé ou un master pour se spécialiser davantage, par exemple en management de la santé ou en recherche.</p>
+      <p>Une thèse est en général financée. Le contrat doctoral est proposé par l'école doctorale ou par un projet de recherche. La convention CIFRE associe une entreprise, un laboratoire et le doctorant, qui est salarié de l'entreprise. Elle est gérée par l'<a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT</a>.</p>
+      <p>Après la thèse, on peut continuer dans la recherche publique, souvent après un ou deux contrats de postdoctorat, ou rejoindre le service de recherche d'une entreprise. Les sujets de thèse sont publiés sur <a href="https://theses.fr" target="_blank" rel="noopener noreferrer">theses.fr</a> et sur le site de l'<a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">ABG</a>.</p>
+    </div>
+
+
+    <h2 class="sub-title" id="apres-etudes">Continuer ses études</h2>
+    <div class="speech">
+      <p>Après un diplôme d'ingénieur, on peut suivre un mastère spécialisé, en un an, pour se spécialiser dans un domaine précis. On peut aussi faire un master 2 orienté recherche avant une thèse. Plus tard, avec de l'expérience, certains suivent une formation en management.</p>
+    </div>
+
+    <h2 class="sub-title">Se préparer dès maintenant</h2>
+    <div class="speech">
+      <p>Choisis tes stages en pensant à la suite. Un stage en laboratoire aide pour une thèse, un stage en entreprise aide pour un premier emploi.</p>
+      <p>Garde une trace de tes projets MESPI et PoC. Ils montrent ce que tu sais faire, et tu peux les ajouter sur ce site.</p>
+      <p>Suis l'actualité de la santé numérique, par exemple les conférences et leurs replays. Parle de ton projet aux enseignants-chercheurs de l'école et aux anciens étudiants, sur la <a href="#contacts">page Contacts</a>.</p>
     </div>
     <p class="see">Tous les sites cités et d'autres ressources : <a href="#liens-utiles">page Liens utiles</a></p>
     <p class="fineprint">Informations générales, à vérifier auprès de l'école, de l'UPEC et des sites officiels.</p>
@@ -1403,7 +1488,7 @@ a.stage:hover{transform:none}
   <div class="wrap">
     <a href="#" class="back">Retour à l'accueil</a>
     <h1 class="section-title view-title" id="view-liens-t" tabindex="-1">Liens utiles</h1>
-    <p class="lead-xl">Les sites officiels pour financer ton stage, trouver un emploi et préparer une thèse.</p>
+    <p class="lead-xl">Les sites officiels pour financer ton stage, trouver un emploi, préparer la suite et suivre la santé numérique.</p>
 
     <h2 class="sub-title">Financer son stage à l'étranger</h2>
     <div class="tbl-wrap"><table class="tbl tbl-inline">
@@ -1433,6 +1518,37 @@ a.stage:hover{transform:none}
         <tr><td><a href="https://www.abg.asso.fr" target="_blank" rel="noopener noreferrer">abg.asso.fr</a></td><td>Offres de thèse et d'emploi pour doctorants et docteurs.</td></tr>
         <tr><td><a href="https://www.anrt.asso.fr" target="_blank" rel="noopener noreferrer">ANRT, dispositif CIFRE</a></td><td>Faire sa thèse salarié d'une entreprise, avec un laboratoire.</td></tr>
         <tr><td><a href="https://www.en.u-pec.fr/en/doctoral-studies" target="_blank" rel="noopener noreferrer">Doctorat à l'UPEC</a></td><td>Les écoles doctorales et l'inscription en thèse à l'UPEC.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">À l'école et à l'UPEC</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://episen.u-pec.fr/formations/technologies-pour-la-sante-its" target="_blank" rel="noopener noreferrer">La formation ITS</a></td><td>Le programme officiel, les admissions et la brochure de la spécialité.</td></tr>
+        <tr><td><a href="https://www.u-pec.fr/fr/etudiant-e/orientation-reorientation/scuio-baip-contacts-horaires-et-acces" target="_blank" rel="noopener noreferrer">SCUIO-BAIP de l'UPEC</a></td><td>Le service d'orientation et d'insertion professionnelle. Il diffuse des offres de stage, d'alternance et d'emploi.</td></tr>
+        <tr><td><a href="https://www.u-pec.fr/fr/etudiant-e/stages-emplois/ateliers" target="_blank" rel="noopener noreferrer">Ateliers de l'UPEC</a></td><td>Ateliers pour préparer son CV, ses candidatures et ses entretiens.</td></tr>
+        <tr><td><a href="https://edtits.org/fr/edt/ITS/" target="_blank" rel="noopener noreferrer">edtits.org</a></td><td>L'emploi du temps de la filière ITS.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Après le diplôme</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://mon-vie-via.businessfrance.fr" target="_blank" rel="noopener noreferrer">VIE et VIA, Business France</a></td><td>Partir travailler de 6 à 24 mois à l'étranger, entre 18 et 28 ans.</td></tr>
+        <tr><td><a href="https://www.etudiant.gouv.fr/fr/statut-national-etudiant-entrepreneur-172" target="_blank" rel="noopener noreferrer">Statut étudiant-entrepreneur</a></td><td>Créer son entreprise pendant ses études ou juste après.</td></tr>
+        <tr><td><a href="#apres">Page Après le diplôme</a></td><td>Toutes les voies possibles expliquées sur ce site.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2 class="sub-title">Santé numérique</h2>
+    <div class="tbl-wrap"><table class="tbl tbl-inline">
+      <thead><tr><th>Site</th><th>Ce qu'on y trouve</th></tr></thead>
+      <tbody>
+        <tr><td><a href="https://esante.gouv.fr/videos" target="_blank" rel="noopener noreferrer">Vidéos de l'Agence du Numérique en Santé</a></td><td>Replays de conférences et de formations, dont les rencontres NLP Santé.</td></tr>
+        <tr><td><a href="https://esante.gouv.fr/produits-services/cert-sante" target="_blank" rel="noopener noreferrer">CERT Santé</a></td><td>La cybersécurité des établissements de santé en France.</td></tr>
+        <tr><td><a href="https://physionet.org" target="_blank" rel="noopener noreferrer">PhysioNet</a></td><td>Des données médicales publiques, comme des signaux ECG, pour s'entraîner.</td></tr>
       </tbody>
     </table></div>
 
